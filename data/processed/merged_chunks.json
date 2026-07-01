@@ -1,0 +1,1377 @@
+[
+  {
+    "id": "de9948df6448f6ba2c385128aa3a1a7e",
+    "text": "I N   B R I E F",
+    "metadata": {
+      "source_file": "2021_pdf.pdf",
+      "year": 2021,
+      "page_number": 1,
+      "section": "",
+      "chunk_type": "text"
+    }
+  },
+  {
+    "id": "2a94d342e503439513cb896751ec9680",
+    "text": "FOOD AND AGRICULTURE THE STATE OF\nMAKING AGRIFOOD SYSTEMS MORE RESILIENT TO SHOCKS AND STRESSES\nRequired citation:\nFAO. 2021. In Brief to The State of Food and Agriculture 2021. Making agrifood systems more resilient to shocks and stresses . Rome, FAO. https://doi.org/10.4060/cb7351en\nThis booklet contains the key messages and content from the publication The State of Food and Agriculture 2021 . The numbering of tables and figures corresponds to that publication.",
+    "metadata": {
+      "source_file": "2021_pdf.pdf",
+      "year": 2021,
+      "page_number": 1,
+      "section": "FOOD AND AGRICULTURE THE STATE OF",
+      "chunk_type": "text"
+    }
+  },
+  {
+    "id": "548fd6017bd4c5f3e4368f1a71360823",
+    "text": "COVER PHOTOGRAPH\n\u00a9123RF/bvh2228\nVIET NAM. Farmers working in terraced rice fields in Mu Cang Chai, Yen Bai.",
+    "metadata": {
+      "source_file": "2021_pdf.pdf",
+      "year": 2021,
+      "page_number": 2,
+      "section": "COVER PHOTOGRAPH",
+      "chunk_type": "text"
+    }
+  },
+  {
+    "id": "ab1f10b9c022c07d45c174506a0a8d7b",
+    "text": "CORE MESSAGES\n1 T o preserve their functionality and ensure the food security, nutrition and livelihoods of millions of people, agrifood systems must become more resilient to increasing shocks and stresses of diverse origins, both biophysical and socio-economic.\n2 B ecause agrifood systems are complex including primary production, food supply chains, domestic transport networks and households - and involve many interlinked actors, a shock in any component can spread rapidly throughout systems.\n3 T he fragility of agrifood systems can affect large numbers of people: already 3\u00a0billion people cannot afford a healthy diet and an additional 1\u00a0billion would join their ranks if a shock reduced their income by one-third. Food costs could increase for up to 845\u00a0million people if a disruption to critical transport links were to occur.\n4 O f the five distinct resilience capacities agrifood systems must have - to prevent, anticipate, absorb, adapt and transform - absorptive capacity is critical in confronting unforeseen shocks and is complementary to risk management of shocks that can be anticipated.\n5 K ey to building the absorptive capacity of agrifood systems is diversity in food sources (domestic production, imports or existing stocks), diversity of actors in food supply chains, redundant and robust transport networks, and affordability of a healthy diet for all households, particularly the poorest and most vulnerable.",
+    "metadata": {
+      "source_file": "2021_pdf.pdf",
+      "year": 2021,
+      "page_number": 4,
+      "section": "CORE MESSAGES",
+      "chunk_type": "text"
+    }
+  },
+  {
+    "id": "5d55abf6f7fca8de2a231750b907ce28",
+    "text": "6 R isk management strategies for shocks such as droughts, floods and pests - including multi-risk assessments, timely forecasts, early warning systems and early action plans - are key to help all agrifood systems' actors prevent and anticipate major disruptions to systems and avoid human suffering and costly recovery interventions.\n7 E nhancing the resilience of food supply chains requires government support to develop small and medium agrifood enterprises, cooperatives, consortia and clusters, as well as social protection programmes.\n8 Resilience capacities of rural low-income households, in particular small-scale producers whose livelihoods are increasingly vulnerable to climate shocks and depletion of natural resources, can be significantly strengthened through education, non-farm employment and cash transfers.\n9 Ensuring economic access to sufficient food for a healthy diet at all times is a key dimension of agrifood systems' resilience. Policies and investments that reduce poverty, generate decent employment and expand access to education and basic services, as well as social protection programmes when needed, are essential building blocks of resilience.\n10 B uilding resilient agrifood systems should be a key policy objective and must ensure that all agrifood systems' components function well over time. This requires mainstreaming resilience in agrifood policies and greater coordination across all relevant sectors and layers of government institutions to ensure policy coherence.",
+    "metadata": {
+      "source_file": "2021_pdf.pdf",
+      "year": 2021,
+      "page_number": 4,
+      "section": "CORE MESSAGES",
+      "chunk_type": "text"
+    }
+  },
+  {
+    "id": "e6b0b58477e823a112c94fd4ee7ce624",
+    "text": "FOREWORD\nT he novel coronavirus disease (COVID-19) pandemic has had profound impacts on all our lives and we continue to struggle with it. Border closures and curfews to contain the spread of the SARS-CoV-2 virus stopped international travel, shut down countless businesses and left millions of people unemployed. Restrictions on the movement of people and goods, particularly in the initial stages of the pandemic, impeded the flow of inputs to farmers and of their produce to markets. Where harvesting and transport were blocked, huge quantities of fresh fruits and vegetables were left to decay in farmers' fields.\nRestrictions have harmed not only agrifood trade, agrifood supply chains and agrifood markets, but also people's lives, livelihoods and nutrition. After initial disruptions and uncertainty, many supply chains showed a remarkable degree of resilience in absorbing and adapting to the shock caused by the pandemic; however, lack of access to adequate food for millions of people emerged as a huge and persistent problem. Many rural people were unable to travel for seasonal work - an important source of income in poor communities. Immobilized by lockdowns, low-income urban households saw their incomes and spending on food fall sharply.",
+    "metadata": {
+      "source_file": "2021_pdf.pdf",
+      "year": 2021,
+      "page_number": 5,
+      "section": "FOREWORD",
+      "chunk_type": "text"
+    }
+  },
+  {
+    "id": "2b2032e607b2a8ac6ee17a09944826e6",
+    "text": "Even before the COVID-19 pandemic, the world was not on track to meet the shared commitment to end global hunger and malnutrition in all its forms by 2030, but the pandemic has sent us even further off track. This year's State of Food Security and Nutrition in the World estimates that between 720\u00a0and 811\u00a0million people were affected by hunger in 2020, up to 161\u00a0million more than in 2019, with the increase largely propelled by the COVID-19 crisis. Tragically, women and children have often borne the brunt of the crisis. According to the Sustainable Development Goals Report 2020 , the disruption of health services and access to adequate food has added to the toll of under-five and maternal deaths. The United Nations' Policy Brief: The Impact of COVID-19 on Food Security and Nutrition suggests that 370\u00a0million children have been denied school meals owing to school closures. There is no doubt that the impact of the pandemic on food security and nutrition will be felt for many years.\nAgrifood production and supply chains have historically been vulnerable to shocks from droughts and floods to armed conflict and food price hikes - and are under growing pressure from longer-term stresses, including the climate crisis and environmental degradation. But the COVID-19 pandemic is exceptional in that it has shown how a shock of global proportions can occur suddenly, spread rapidly and compromise the food security, nutrition status and livelihoods of billions of people to an unprecedented degree and over a long period.",
+    "metadata": {
+      "source_file": "2021_pdf.pdf",
+      "year": 2021,
+      "page_number": 5,
+      "section": "FOREWORD",
+      "chunk_type": "text"
+    }
+  },
+  {
+    "id": "8062b2e6b4346276044681e8a290a250",
+    "text": "The COVID-19 pandemic has left the fragilities of national agrifood systems widely exposed. An obvious reason to address these fragilities is, of course, the unwelcome increase in food insecurity and malnutrition. However, agrifood systems are too large for us to believe that their fragilities, if left unaddressed, will impede only the goal of achieving Zero Hunger by 2030, however crucial this objective may be. The implications go further. Agrifood systems produce 11\u00a0billion tonnes of food a year, employing 4\u00a0billion people directly or indirectly. The agrifood sector, including forestry and fisheries, also accounts for one-third of the anthropogenic greenhouse gas emissions driving climate change and occupies 37\u00a0percent of the Earth's land area. Agrifood systems have, therefore, an essential role to play in realizing other Sustainable Development Goals (SDGs) related to poverty, resource and energy efficiency, cleaner economies, and healthy aquatic and terrestrial ecosystems, among others.\nInternational consensus has grown around the idea that transforming agrifood systems - towards greater efficiency, resilience, inclusiveness and sustainability - is an essential condition for realizing the 2030 Agenda for Sustainable Development. Momentum for change led to the first ever United Nations Food Systems Summit in September 2021, which agreed on innovative solutions and strategies to transform agrifood systems and leverage those changes to deliver progress across all the SDGs. The Summit's call to action focused on five objectives, one of which is building resilience to vulnerabilities, shocks and stresses to ensure the continued functioning of healthy, sustainable agrifood systems.",
+    "metadata": {
+      "source_file": "2021_pdf.pdf",
+      "year": 2021,
+      "page_number": 5,
+      "section": "FOREWORD",
+      "chunk_type": "text"
+    }
+  },
+  {
+    "id": "665f2e2e25df52f40c2c7c375f0f946e",
+    "text": "The theme of this year's report responds to the United Nations Food Systems Summit's call to bring forward a series of concrete actions that people from all over the world can take to support transformation of the world's agrifood systems. More specifically, the report provides evidence and guidance on actions that can help actors in agrifood systems manage their vulnerability to shocks and stresses, and strengthen the capacity of these systems to support livelihoods and sustainably provide continuous access to sufficient, safe and nutritious food to all in the face of disruptions.\nTo this end, the Food and Agriculture Organization of the United Nations (FAO) has developed a suite of resilience indicators designed to measure the robustness of primary production, the extent of food availability, and the degree of people's physical and economic access to adequate food in countries worldwide. These indicators can help assess the capacity of national agrifood systems to absorb the impact of any shock, which is a key aspect of resilience. Analysis shows that a country's primary production sector is more resilient when it produces a diverse mix of food and non-food products and sells them to a wide range of markets, both domestic and international, a configuration mainly seen in higher-income countries or those with a large agrifood base. In terms of food availability, however, analysis of multiple sourcing pathways for crop, fish and livestock commodities shows that lower-income countries have a diversity that is comparable to that of larger, higher-income countries.",
+    "metadata": {
+      "source_file": "2021_pdf.pdf",
+      "year": 2021,
+      "page_number": 6,
+      "section": "FOREWORD",
+      "chunk_type": "text"
+    }
+  },
+  {
+    "id": "c0ee980d29dacc8045459e9013029e4c",
+    "text": "Another important aspect underscored by this report is that low-income countries face much bigger challenges in ensuring physical access to food through transport networks, key to keeping agrifood supply chains active. Analysis of data from 90\u00a0countries shows that if main transport routes were disrupted, many low-income countries in particular would have limited capacity to decentralize food distribution or use alternative delivery routes. For nearly half the countries analysed, the closure of critical network links would increase local transport time by 20\u00a0percent or more, thereby increasing costs and food prices for consumers.\nTaking an agrifood systems approach, the report also notes that risks associated with economic access to food are even more worrisome. Globally, we already know that around 3\u00a0billion people cannot afford a healthy diet to protect against malnutrition. Since low-income households spend most of their income on food, any significant loss of purchasing power - from food price hikes, crop failures or loss of income - poses a threat to their food security and nutrition. In fact, this report finds that an additional 1\u00a0billion people are at risk as they would not be able to afford a healthy diet if a shock were to reduce their incomes by one-third. The burden of this shock would fall mostly on middle-income countries, but the report also notes that, in the event of such an income shock, proportionately many more people in low-income countries would be unable to afford even an energy-sufficient diet. These risks are unacceptable in a world that produces enough food to feed its entire population.",
+    "metadata": {
+      "source_file": "2021_pdf.pdf",
+      "year": 2021,
+      "page_number": 6,
+      "section": "FOREWORD",
+      "chunk_type": "text"
+    }
+  },
+  {
+    "id": "deb1a5a6d5c55bb5ab7e2fe8134a3fac",
+    "text": "The report finds that diverse, redundant and well-connected agrifood supply chains are needed to increase resilience, as they provide multiple pathways for producing, sourcing and distributing food. However, some actors in these agrifood supply chains are more vulnerable than others. The vulnerability of small and medium agrifood enterprises (SMAEs) is critical, as well as the fact that the resilience capacity of rural households - especially those involved in small-scale agricultural production - is increasingly put to the test in the face of adverse climatic events and depletion of natural resources.\nBased on the evidence of this report, FAO is in a strong position to recommend that governments make resilience in agrifood systems a strategic part of national and global responses to ongoing and future challenges. A guiding principle is diversity - input sources, production mixes, output markets and supply chains - because diversity creates multiple pathways for absorbing shocks. Connectivity multiplies benefits: well-connected agrifood networks overcome disruptions faster by shifting sources of supply and channels for transport, marketing, inputs and labour.\nGovernments should encourage better coordination and organization of SMAEs within agrifood supply chains through, for example, forming consortia, which increase their scale, visibility and influence. Similarly, small-scale food producers can stay competitive and resilient by integrating into supply chains through producer associations and cooperatives, and by adopting resource-conserving practices. Social protection programmes may be needed to improve rural households' resilience in the event of shocks. Policies should also address issues beyond agrifood systems, including the need for better health and education services, gender equality and women's participation, and must recognize agrifood's role as a steward of the natural environment.",
+    "metadata": {
+      "source_file": "2021_pdf.pdf",
+      "year": 2021,
+      "page_number": 7,
+      "section": "FOREWORD",
+      "chunk_type": "text"
+    }
+  },
+  {
+    "id": "ce7324704066eb36c6abab3bba39c4af",
+    "text": "FAO stands firmly committed to taking advantage of the opportunity offered by events such as the United Nations Food Systems Summit and others to move from commitments to action in order to transform agrifood systems to make them more efficient, more inclusive, more resilient and more sustainable for better production, better nutrition, a better environment and a better life for all, leaving no one behind. This report offers evidence and guidance to take concrete steps in this important direction.\nQu Dongyu FAO Director-General",
+    "metadata": {
+      "source_file": "2021_pdf.pdf",
+      "year": 2021,
+      "page_number": 8,
+      "section": "FOREWORD",
+      "chunk_type": "text"
+    }
+  },
+  {
+    "id": "b9c078ea92034fcae2123e9fbc0291d7",
+    "text": "SUMMARY",
+    "metadata": {
+      "source_file": "2021_pdf.pdf",
+      "year": 2021,
+      "page_number": 9,
+      "section": "SUMMARY",
+      "chunk_type": "text"
+    }
+  },
+  {
+    "id": "2a63ad463113ae889aa59aba36d5dc65",
+    "text": "RESILIENT AGRIFOOD SYSTEMS ARE A STRATEGIC PART OF THE WORLD'S RESPONSE TO ONGOING AND FUTURE CHALLENGES\nAgrifood systems encompass primary agricultural production of food and non-food products, the production of food of non-agricultural origin, the food supply chain from producer to consumer and the final consumer of food ( Figure from Box 1 ). Globally, these systems produce some 11\u00a0billion tonnes of food each year and form the backbone of many economies. In an ideal world, agrifood systems would be resilient, inclusive and sustainable, producing sufficient, safe and nutritious food for all, and generating livelihoods that guarantee people's economic access to that food. Today, however, agrifood systems fail to keep about 10\u00a0percent of the world's population free from hunger.\nIncreasingly, food supply chains and the livelihoods of agrifood systems' actors are disrupted by shocks - from droughts and floods to armed conflict and food price hikes - and long-term stresses, including climate change and environmental degradation. Risk and uncertainty are inherent in agrifood systems. The vulnerability of agrifood systems became starkly clear in 2020, when measures to contain the novel coronavirus disease (COVID-19) pandemic disrupted global and national supply chains and caused economic downturns in many countries. Loss of purchasing power harmed the food security and nutrition of billions of people, particularly in low-income countries and among the poorest.",
+    "metadata": {
+      "source_file": "2021_pdf.pdf",
+      "year": 2021,
+      "page_number": 9,
+      "section": "RESILIENT AGRIFOOD SYSTEMS ARE A STRATEGIC PART OF THE WORLD'S RESPONSE TO ONGOING AND FUTURE CHALLENGES",
+      "chunk_type": "text"
+    }
+  },
+  {
+    "id": "e9f5694d2b7d7b11b0f78d82652e01d7",
+    "text": "Truly resilient agrifood systems address all dimensions of food security\nThis report examines the challenge of building more resilient agrifood systems and defines agrifood systems' resilience as 'the capacity over time of agrifood systems, in the face of any disruption, to sustainably ensure availability of and access to sufficient, safe and nutritious food for all, and sustain the livelihoods of agrifood systems' actors'.\nAgrifood systems have three main components: (i)\u00a0primary production; (ii)\u00a0food distribution, linking production to consumption through food supply chains and transport networks; and (iii)\u00a0household consumption. Key actors are: primary producers; those providing input supply, post-harvest, storage, transport and food processing services; food distributors, wholesalers and retailers; and households and individuals as final consumers.\nSUMMARY\nTruly resilient agrifood systems must have a robust capacity to prevent, anticipate, absorb, adapt and transform in the face of any disruption, with the functional goal of ensuring food security and nutrition for all and decent livelihoods and incomes for agrifood systems' actors ( Figure 1 ). Such resilience addresses all dimensions of food security, but focuses specifically on stability of access and sustainability, which ensure food security in both the short and the long term.",
+    "metadata": {
+      "source_file": "2021_pdf.pdf",
+      "year": 2021,
+      "page_number": 9,
+      "section": "Truly resilient agrifood systems address all dimensions of food security",
+      "chunk_type": "text"
+    }
+  },
+  {
+    "id": "15635ec478ee0b38004b5ad69d2da33e",
+    "text": "Shocks have immediate impact, while stresses gradually undermine systems' coping capacity\nCompared to other economic sectors, agriculture is disproportionately exposed and vulnerable to adverse natural hazards, especially those climate related.\nShocks have immediate impact, while stresses are slow processes that gradually undermine the capacity of systems to cope with change and which render them more vulnerable. Agrifood systems' components and actors are exposed to shocks and stresses of various types and intensity, which can spread quickly throughout systems with different impacts on different systems' components and actors. Among producers, shocks are most likely to affect the livelihoods of low-income, small-scale operators; among food consumers, the poorest will be the most affected by rising food prices.\nRisk management strategies that reduce exposure and vulnerability to a known, specific shock - such as drought preparedness - help build agrifood systems' resilience. However, the COVID-19 crisis has shown that some shocks are unpredictable in terms of timing and extent. Building resilience is, therefore, more than risk management: resilient agrifood systems are a strategic component of the world's response to ongoing and future challenges.",
+    "metadata": {
+      "source_file": "2021_pdf.pdf",
+      "year": 2021,
+      "page_number": 10,
+      "section": "Shocks have immediate impact, while stresses gradually undermine systems' coping capacity",
+      "chunk_type": "text"
+    }
+  },
+  {
+    "id": "6dcb2a99a4672bab73f182f58eb78fd3",
+    "text": "The ability to withstand shocks and stresses and bounce back is key in an uncertain environment\nA key focus of the report is building the capacity of agrifood systems to absorb the impacts of shocks and stresses.\nAbsorptive capacity refers to the ability to withstand shocks and stresses and bounce back in the aftermath, using predetermined responses to preserve and restore essential basic structures and functions. It is particularly important to address unforeseeable shocks.\nThe magnitude of the impact of shocks and stresses is shaped by the specific vulnerabilities and resilience capacity of agrifood systems' components and actors, as well as the surrounding context and external sectors, such as energy and health ( Figure 2 ). Complex, bidirectional linkages mean that disruptions to food production eventually impact on household food security, while shocks affecting food consumption can ripple back to affect producers; this in turn will affect the environment.",
+    "metadata": {
+      "source_file": "2021_pdf.pdf",
+      "year": 2021,
+      "page_number": 11,
+      "section": "The ability to withstand shocks and stresses and bounce back is key in an uncertain environment",
+      "chunk_type": "text"
+    }
+  },
+  {
+    "id": "6715d746073a59b777eec841e4a9ea7e",
+    "text": "UNDERSTANDING SYSTEMS' FUNCTIONS AND VULNERABILITIES\nThe report analyses the absorptive capacity of agrifood systems at the national level using a series of indicators linked to four key systems' functions, that is, to ensure: (i)\u00a0robust primary production; (ii)\u00a0availability of food; (iii)\u00a0physical access to food; and\n(iv)\u00a0economic access to food. Each national system is unique, comprising numerous components and actors, operating on several interlinked levels, and often including international trade. Policymakers need to understand systems' functioning and be aware of potential vulnerabilities.",
+    "metadata": {
+      "source_file": "2021_pdf.pdf",
+      "year": 2021,
+      "page_number": 12,
+      "section": "UNDERSTANDING SYSTEMS' FUNCTIONS AND VULNERABILITIES",
+      "chunk_type": "text"
+    }
+  },
+  {
+    "id": "3a173aa8b4b171ea061edc6c9c995339",
+    "text": "Diversity in production and trade partners can help minimize risk\nTo measure the capacity of primary producers to absorb shocks, FAO developed a primary production flexibility index (PPFI) to measure the extent of diversity in production across crop and livestock commodities and the potential to produce for domestic and export markets. A high PPFI value indicates multiple potential pathways for generating agricultural value and for finding final outlets for primary food production. For most of countries, the PPFI is driven by domestic market diversity, and countries with the lowest diversity values are strongly skewed towards the domestic market ( Figure 3 ). Most are low-income countries, with little external trade. Greater diversification is found in high-income countries or in those with a large agricultural base. These rely on a mix of comparative advantage in producing and exporting agricultural products, openness to international trade, and a sizeable domestic demand.\nHowever, even countries with a sizeable agricultural base and export demand may reveal a low capacity to absorb shocks if the number of trading partners or exported commodities is limited. If those partners or commodities suffer a shock, the country is left with limited options.",
+    "metadata": {
+      "source_file": "2021_pdf.pdf",
+      "year": 2021,
+      "page_number": 12,
+      "section": "Diversity in production and trade partners can help minimize risk",
+      "chunk_type": "text"
+    }
+  },
+  {
+    "id": "9e45303bb2b89c792497d4026490c035",
+    "text": "Another important function of agrifood systems is to make available a diverse range of foods that provide the nutrients essential for human health. To measure their capacity to absorb shocks and ensure the availability of food necessary for a nutritious diet, FAO also developed the dietary sourcing flexibility index (DSFI) for this report. The indicator captures the multiple sourcing pathways of crop, fish and livestock commodities available from domestic production, food imports and available stocks. What emerges is that countries diversify their sources of food in different ways and effectiveness in diversifying does not depend on country size or income level ( Figure 4 ). Where income does matter is in diversifying sources of fruits and vegetables, which is limited in low-income countries due to logistical constraints associated with transporting and storing perishables.\nThose importing from multiple trade partners and across multiple commodities attain among the highest DSFI scores by buffering any supply shocks over many partners and commodities. Conversely, countries dependent on food imports from only a few major sources are vulnerable to shocks that hit their trading partners. In this case, diversifying import baskets and international trade partners, and possibly investing in domestic stocks, would be prudent.",
+    "metadata": {
+      "source_file": "2021_pdf.pdf",
+      "year": 2021,
+      "page_number": 13,
+      "section": "Diversity in production and trade partners can help minimize risk",
+      "chunk_type": "text"
+    }
+  },
+  {
+    "id": "fc0d31aeb06def2b0e87550b24d19709",
+    "text": "Ensuring physical and economic access to food is a key aspect of agrifood systems' resilience\nAn efficient, flexible transport network with optimal redundancy guarantees physical access to food at subnational level. FAO analysed the structural vulnerabilities of food transport networks around the world by examining how transport networks connect food demand nodes to where food is produced. The analysis measured food systems' capacity to respond locally to disruptions, the availability of alternative routes, and systems' sensitivity to the closure of critical links owing to shocks or stresses. \u00bb",
+    "metadata": {
+      "source_file": "2021_pdf.pdf",
+      "year": 2021,
+      "page_number": 13,
+      "section": "Ensuring physical and economic access to food is a key aspect of agrifood systems' resilience",
+      "chunk_type": "text"
+    }
+  },
+  {
+    "id": "635c4d68836a6784f1bf530fd3df0d15",
+    "text": "FIGURE 3 PPFI FOR PROTEIN, 2016-2018\nNOTES: The graph plots the contribution of diversity of exports and trade partners against the contribution of diversity of domestic production for the domestic market, both to the total value of the PPFI, for protein terms. The size of the orange bubbles represents the balance between the two (i.e. the balance between what is exported and what goes to the domestic market). Countries placed in the same diagonal line report the same value for export and domestic diversity - 0.4, 0.5 and 0.6, respectively. Results include all crop and livestock commodities for which FAOSTAT production and trade data were available. Fisheries and aquaculture are excluded due to the lack of trade partner data and protein conversion factors for fish species. Due to limited producer price data, non-food agricultural commodities are also excluded and the protein content of food commodities is a proxy for agricultural value. Protein conversion factors are calculated based on FAOSTAT data and then used to convert tonnes of food into tonnes of protein. To simplify graphic presentation, 90\u00a0countries that overlapped in the graph were dropped. Results are the three-year average of 2016, 2017 and 2018. Results for the full set of countries are in Annex\u00a03 of the report. See Annex\u00a01 of the report for methodology and data sources.",
+    "metadata": {
+      "source_file": "2021_pdf.pdf",
+      "year": 2021,
+      "page_number": 14,
+      "section": "FIGURE 3 PPFI FOR PROTEIN, 2016-2018",
+      "chunk_type": "text"
+    }
+  },
+  {
+    "id": "ca81f8361377e2dbce8d72e1e969fd20",
+    "text": "SOURCE: FAO elaboration for the report.\nT\nH\nE\nS\nT\nA\nE\nO\nF\nO\nD\nA\nN\nD\nA\nG\nR\nI\nC\nU\nL\nT\nR\nE\n2\n0\n2\n1",
+    "metadata": {
+      "source_file": "2021_pdf.pdf",
+      "year": 2021,
+      "page_number": 14,
+      "section": "FIGURE 3 PPFI FOR PROTEIN, 2016-2018",
+      "chunk_type": "text"
+    }
+  },
+  {
+    "id": "5688c669f131f36695878dae79f0b1e9",
+    "text": "FIGURE 4 DSFI FOR KILOCALORIES, 2016-2018\nNOTES: The graph plots the contribution of the diversity of imports (i.e. diversity of imports and trade partners plus balance of sourcing: internal or external) against the contribution of the diversity of domestic production (for both domestic market or exports), both to the total value of the DSFI, for kilocalories. The size of the blue bubbles represents the contribution of the diversity of stocks to the DSFI. Countries placed in the same diagonal line report the same value for production and import diversity - 0.4, 0.5 and 0.6, respectively. Results include all crop, fish and livestock commodities for which FAOSTAT new food balance sheets and trade data were available. Kilocalorie conversion factors are based on FAOSTAT data and then used to convert tonnes of food into kilocalories. To simplify graphic presentation, 40 countries that overlapped in the graph were dropped. Results are the three-year average of 2016, 2017 and 2018. Results for the full set of countries disaggregated by DSFI contributions are available in Annex\u00a03 of the report. See Annex\u00a01 of the report for methodology and data sources. SOURCE: FAO elaboration for the report.",
+    "metadata": {
+      "source_file": "2021_pdf.pdf",
+      "year": 2021,
+      "page_number": 15,
+      "section": "FIGURE 4 DSFI FOR KILOCALORIES, 2016-2018",
+      "chunk_type": "text"
+    }
+  },
+  {
+    "id": "bf267dc377a87f854c674c61c601fae7",
+    "text": "While several very large countries had long distribution networks, food production and distribution in others could be adjusted to more locally based systems, if needed. Low-income countries face the biggest challenges in applying system-wide resilience measures to their food transport networks. They have limited capacity to adjust to local systems and lack reliable alternative routes during disruptions ( Table 1 ). Since proximity-based resilience depends on how production is distributed relative to demand, some large, high-income countries are also vulnerable. For nearly half the countries analysed, the closure of critical network links would increase local travel time by 20\u00a0percent or more, increasing food costs. \u00bb\nProviding physical access to food is not enough to ensure food security. Well-functioning agrifood systems must also ensure people's economic access to food. Globally, some 3\u00a0billion people cannot afford a healthy diet, one that protects against malnutrition in all its forms. If a shock reduced their income by one-third, a healthy diet would be beyond the financial reach of an additional 1\u00a0billion people. Out of the 1\u00a0billion people at risk, 95\u00a0percent live in lowerand upper-middle-income countries ( Table\u00a02 ). In low-income countries - where already a large majority cannot afford a healthy diet - the challenge is that many more people risk not being able to afford even an energy-sufficient diet, consisting mainly of starchy staples that provide the energy needed for a day's work.",
+    "metadata": {
+      "source_file": "2021_pdf.pdf",
+      "year": 2021,
+      "page_number": 15,
+      "section": "FIGURE 4 DSFI FOR KILOCALORIES, 2016-2018",
+      "chunk_type": "text"
+    }
+  },
+  {
+    "id": "c71713ad063b9cf673e479b19519a20c",
+    "text": "To ensure the affordability of a healthy diet, either the cost of food must come down, or the incomes of the vulnerable population must increase or be supported through, for example, social protection programmes - or, ideally, both ( Figure 6 ).",
+    "metadata": {
+      "source_file": "2021_pdf.pdf",
+      "year": 2021,
+      "page_number": 16,
+      "section": "FIGURE 4 DSFI FOR KILOCALORIES, 2016-2018",
+      "chunk_type": "text"
+    }
+  },
+  {
+    "id": "0b36b93bf2eff7db99b44a7666e65b97",
+    "text": "DIVERSE, REDUNDANT, WELL-CONNECTED FOOD SUPPLY CHAINS UNDERPIN RESILIENCE\nThe smooth functioning of food supply chains underpins the resilience of national agrifood systems. A food supply chain is composed of interconnected activities performed by various actors who, in turn, draw on lateral chains that supply inputs and logistic services. The capacity of a food supply chain to absorb shocks depends on the resilience of each of its segments. Diverse, redundant and well-connected food supply chains enhance agrifood systems' resilience by providing multiple pathways for producing, sourcing and distributing food.\nUnderstanding how shocks and stresses are likely to affect a given food supply chain is the key to developing resilience capacities. Large-scale modern food supply chains proved resilient to COVID-19 lockdowns because they operate on a global scale, with the capacity to adjust to disruptions geographically and temporally. Transitional supply chains, with their multitude of small and medium agrifood enterprises (SMAEs) and heavy reliance on labour, were more vulnerable to labour and transport disruptions. There is also evidence that some traditional supply \u00bb",
+    "metadata": {
+      "source_file": "2021_pdf.pdf",
+      "year": 2021,
+      "page_number": 16,
+      "section": "DIVERSE, REDUNDANT, WELL-CONNECTED FOOD SUPPLY CHAINS UNDERPIN RESILIENCE",
+      "chunk_type": "text"
+    }
+  },
+  {
+    "id": "549d4a017cfde168a412cb17e556ac0e",
+    "text": "TABLE 1   INDICATORS OF RESILIENCE AND VULNERABILITY OF FOOD TRANSPORT NETWORKS FOR SELECTED COUNTRIES",
+    "metadata": {
+      "source_file": "2021_pdf.pdf",
+      "year": 2021,
+      "page_number": 17,
+      "section": "TABLE 1   INDICATORS OF RESILIENCE AND VULNERABILITY OF FOOD TRANSPORT NETWORKS FOR SELECTED COUNTRIES",
+      "chunk_type": "text"
+    }
+  },
+  {
+    "id": "f9153c4346ed7e9e6075cca135642d98",
+    "text": "| COUNTRY                                                                                     | SYSTEM-WIDE MEASURES       | SYSTEM-WIDE MEASURES   | LOCALIZED DISRUPTION                | LOCALIZED DISRUPTION                    |\n|---------------------------------------------------------------------------------------------|----------------------------|------------------------|-------------------------------------|-----------------------------------------|\n|                                                                                             | Proximity-based resilience | Route redundancy       | Relative detour cost (local impact) | Relative detour cost (aggregate impact) |\n| Democratic Republic of the Congo                                                            |                            |                        |                                     |                                         |\n| Haiti                                                                                       |                            |                        |                                     |                                         |\n| Madagascar                                                                                  |                            |                        |                                     |                                         |\n| Low-income Mali                                                                             |                            |                        |                                     |                                         |\n| Niger                                                                                       |                            |                        |                                     |                                         |\n| Somalia                                                                                     |                            |                        |                                     |                                         |\n| South Sudan                                                                                 |                            |                        |                                     |                                         |\n| Sudan                                                                                       |                            |                        |                                     |                                         |\n| Lower-middle-income Bangladesh India Myanmar Nigeria Pakistan Papua New Philippines Senegal |                            |                        |                                     |                                         |\n| Guinea                                                                                      |                            |                        |                                     |                                         |\n| Zambia                                                                                      |                            |                        |                                     |                                         |\n| China                                                                                       |                            |                        |                                     |                                         |\n| Upper-middle-income Russian Federation                                                      |                            |                        |                                     |                                         |\n| South Africa                                                                                |                            |                        |                                     |                                         |\n| Thailand                                                                                    |                            |                        |                                     |                                         |\n| Australia                                                                                   |                            |                        |                                     |                                         |\n| Canada                                                                                      |                            |                        |                                     |                                         |\n| High-income Chile                                                                           |                            |                        |                                     |                                         |\n| France                                                                                      |                            |                        |                                     |                                         |\n| United States of America                                                                    |                            |                        |                                     |                                         |\n| Food transport network resilience                                                           |                            |                        |                                     |                                         |\n| Low Medium                                                                                  | High                       | Very                   | high                                |                                         |",
+    "metadata": {
+      "source_file": "2021_pdf.pdf",
+      "year": 2021,
+      "page_number": 17,
+      "section": "TABLE 1   INDICATORS OF RESILIENCE AND VULNERABILITY OF FOOD TRANSPORT NETWORKS FOR SELECTED COUNTRIES",
+      "chunk_type": "table"
+    }
+  },
+  {
+    "id": "ac417be2f9323e5900a8fa588b8fac30",
+    "text": "NOTE: Proximity-based resilience is measured as follows: low when values are less than or equal to 0.02; medium when values range between 0.02 and 0.05; high for between 0.05 and 0.2; and very high when it surpasses 0.2. Route redundancy is measured as follows: low when values are less than or equal to 70; medium when values range between 70 and 80; high for between 80 and 90; and very high when it surpasses 90. Relative detour cost (local impact) is measured as follows: low (resilience) when values surpass 30; medium when values range between 15 and 30; high for between 5 and 15; and very high when values are less than or equal to 5. Finally, relative detour cost (aggregate impact) is measured as follows: low (resilience) when values surpass 10; medium when values range between 5 and 10; high for between 2 and 5; and very high when values are less than or equal to 2. Proximity-based resilience is corrected for tonnage. Countries were selected based on population (more than 5\u00a0million), income group and region, so as to capture as much differentiation as possible. See Annex\u00a01 of the report for methodology and Annex 3 of the report for the results for the full set of countries . SOURCE: Nelson et al . (forthcoming).",
+    "metadata": {
+      "source_file": "2021_pdf.pdf",
+      "year": 2021,
+      "page_number": 17,
+      "section": "TABLE 1   INDICATORS OF RESILIENCE AND VULNERABILITY OF FOOD TRANSPORT NETWORKS FOR SELECTED COUNTRIES",
+      "chunk_type": "text"
+    }
+  },
+  {
+    "id": "6f6db43f7e64c9e190aa7e22709d0cb1",
+    "text": "TABLE 2   INDICATORS OF UNAFFORDABILITY OF HEALTHY DIETS",
+    "metadata": {
+      "source_file": "2021_pdf.pdf",
+      "year": 2021,
+      "page_number": 18,
+      "section": "TABLE 2   INDICATORS OF UNAFFORDABILITY OF HEALTHY DIETS",
+      "chunk_type": "text"
+    }
+  },
+  {
+    "id": "aff65d63eb3f5f29a6c8255cba2f9b2d",
+    "text": "|                                  | Number of people unable to afford a healthy diet in 2019   | Number of people unable to afford a healthy diet in 2019   | Number of people at risk of unaffordability of a healthy diet if incomes are reduced by one-third   | Number of people at risk of unaffordability of a healthy diet if incomes are reduced by one-third   |\n|----------------------------------|------------------------------------------------------------|------------------------------------------------------------|-----------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------|\n|                                  | Percent                                                    | Total number (millions)                                    | Percent                                                                                             | Total number (millions)                                                                             |\n| WORLD                            | 41.9                                                       | 3 000.5                                                    | 13.4                                                                                                | 956.4                                                                                               |\n| Central Asia                     | 16.9                                                       | 5.8                                                        | 18.1                                                                                                | 6.2                                                                                                 |\n| Eastern and South-eastern Asia   | 23.9                                                       | 530.0                                                      | 18.0                                                                                                | 398.0                                                                                               |\n| Europe                           | 1.7                                                        | 12.0                                                       | 3.1                                                                                                 | 22.0                                                                                                |\n| Latin America and the Caribbean  | 19.3                                                       | 113.0                                                      | 14.5                                                                                                | 85.0                                                                                                |\n| Northern Africa and Western Asia | 45.0                                                       | 178.0                                                      | 15.1                                                                                                | 60.0                                                                                                |\n| Northern America                 | 1.4                                                        | 5.1                                                        | 0.5                                                                                                 | 1.7                                                                                                 |\n| Oceania                          | 1.8                                                        | 0.5                                                        | 0.9                                                                                                 | 0.2                                                                                                 |\n| Southern Asia                    | 71.3                                                       | 1 282.0                                                    | 16.8                                                                                                | 303.0                                                                                               |\n| Sub-Saharan Africa               | 84.7                                                       | 875.0                                                      | 7.8                                                                                                 | 81.0                                                                                                |\n| COUNTRY INCOME GROUPS            |                                                            |                                                            |                                                                                                     |                                                                                                     |\n| Low-income                       | 87.6                                                       | 463.0                                                      | 6.9                                                                                                 | 37.0                                                                                                |\n| Lower-middle-income              | 69.6                                                       | 1 953.0                                                    | 15.9                                                                                                | 447.0                                                                                               |\n| Upper-middle-income              | 21.1                                                       | 568.0                                                      | 17.1                                                                                                | 460.0                                                                                               |\n| High-income                      | 1.4                                                        | 16.0                                                       | 1.1                                                                                                 | 12.0                                                                                                |",
+    "metadata": {
+      "source_file": "2021_pdf.pdf",
+      "year": 2021,
+      "page_number": 18,
+      "section": "TABLE 2   INDICATORS OF UNAFFORDABILITY OF HEALTHY DIETS",
+      "chunk_type": "table"
+    }
+  },
+  {
+    "id": "5458eb015aa113afce342843a28f1da2",
+    "text": "NOTES: The table shows the number and share of people who cannot afford a healthy diet, or who are at risk of not being able to afford one if a shock reduces their income by one-third, by region and income group in 2019. The 2019 cost of a healthy diet is taken from FAO et al . (2021). See Annex\u00a01 of the report for methodology and data sources and Annex 3 of the report for the results for the full set of countries. SOURCE: FAO elaboration for the report.\nchains - spatially short and involving a small number of local intermediaries filled gaps left by modern and transitional chains disrupted by lockdowns. Many proved to be nimble in their responses, especially in high-income countries. However, traditional supply chains are usually more vulnerable because, as they are often highly informal, they are invisible in national statistics, and \u00bb\ngovernment support and social protection programmes do not reach them ( Figure 8 ).",
+    "metadata": {
+      "source_file": "2021_pdf.pdf",
+      "year": 2021,
+      "page_number": 18,
+      "section": "TABLE 2   INDICATORS OF UNAFFORDABILITY OF HEALTHY DIETS",
+      "chunk_type": "text"
+    }
+  },
+  {
+    "id": "37b6aa6cc3997ac7a459b1943af034bb",
+    "text": "Resilience-building strategies may involve trade-offs with efficiency and inclusiveness\nAgrifood businesses have different capacities to bear risk and make resilience-building investments. Businesses may adopt diversification or\n\u00bb",
+    "metadata": {
+      "source_file": "2021_pdf.pdf",
+      "year": 2021,
+      "page_number": 18,
+      "section": "Resilience-building strategies may involve trade-offs with efficiency and inclusiveness",
+      "chunk_type": "text"
+    }
+  },
+  {
+    "id": "b776e1aca32058512eebe692ddca5245",
+    "text": "FIGURE 6 PLACEMENT OF SELECTED COUNTRIES BASED ON THE LEVEL OF ECONOMIC ACCESS TO A HEALTHY DIET AND DSFI FOR TONNES OF FRUITS AND VEGETABLES, 2016-2019\nNOTES: The horizontal axis represents the share of population who cannot afford a healthy diet, while the vertical axis is the share of population at risk of not being able to afford one if a shock reduces their income by one-third or more. The size of each country's bubble indicates the value of the DSFI (see Box\u00a05 of the report) for tonnes of fruits and vegetables. To simplify graphic presentation, 20 high-income countries with very low levels of unaffordability (up to 1 percent) were dropped. The DSFI refers to 2016-2018 averaged data and the economic access indicator refers to 2019 data. See Annex 1 of the report for methodology and data sources and Annex 3 of the report for the results for the full set of countries.\nSOURCE: FAO elaboration for the report.\nredundancy strategies that reinforce the capacity of agrifood systems to absorb shocks by duplicating critical components and functions, or both, at the expense of efficiency. To reduce such trade-offs, businesses may seek partnerships with other, complementary companies. But this may not be feasible for SMAEs, which \u00bb",
+    "metadata": {
+      "source_file": "2021_pdf.pdf",
+      "year": 2021,
+      "page_number": 19,
+      "section": "FIGURE 6 PLACEMENT OF SELECTED COUNTRIES BASED ON THE LEVEL OF ECONOMIC ACCESS TO A HEALTHY DIET AND DSFI FOR TONNES OF FRUITS AND VEGETABLES, 2016-2019",
+      "chunk_type": "text"
+    }
+  },
+  {
+    "id": "49d7d9013ad557857e6aeb0432b51a33",
+    "text": "face the double challenge of being resilient while also remaining competitive.\nEssential to all these strategies is public - and increasingly private infrastructure that helps to avert or buffer shocks. Those with well-developed infrastructure or with the capacity to make the necessary investments will survive and outcompete those with less capacity. Agrifood businesses, farmers and agricultural territories that are excluded lose their crucial link to urban and export markets and find themselves in a poverty trap, where the confluence of market and climate changes makes them especially vulnerable. The resulting social costs may outweigh gains from the increased resilience of large-scale firms.\nThe limited resources available to small-scale producers and SMAEs often make recovery following a disruption more difficult. Facilitating access to credit and information can create synergies between efficiency and resilience that accelerate recovery. Governments can also support better coordination and organization of SMAEs within food supply chains. One approach is to form consortia, which increase the scale, visibility and influence of small businesses and facilitate access to private and government funding. Nurturing inter-organizational relationships in networks or strategic alliances can generate relational, structural and cognitive capital, promote more robust and effective risk management through resource pooling, and improve access to modern technologies and know-how. Territorial development tools such as clusters can also ease credit constraints, facilitate human development programmes and the diffusion of digital technologies.",
+    "metadata": {
+      "source_file": "2021_pdf.pdf",
+      "year": 2021,
+      "page_number": 20,
+      "section": "FIGURE 6 PLACEMENT OF SELECTED COUNTRIES BASED ON THE LEVEL OF ECONOMIC ACCESS TO A HEALTHY DIET AND DSFI FOR TONNES OF FRUITS AND VEGETABLES, 2016-2019",
+      "chunk_type": "text"
+    }
+  },
+  {
+    "id": "a36c02b94fd6f39bcaeeec2d2f42010b",
+    "text": "ROBUST RURAL LIVELIHOODS STRENGTHEN ENTIRE SYSTEMS\nThe resilience capacities of all households are important for the functioning of agrifood systems. All households have a role to play in agrifood systems, whether as food producers and suppliers or as consumers. The resilience capacities of rural households - especially low-income small-scale farm families are particularly and increasingly put to the test in the new normal of climate change and depletion of natural resources. Those engaging in diverse and multiple activities are generally better able to cope with, and recover from, stresses and shocks.\nHouseholds that are net food producers are more vulnerable to shocks and stresses that affect agricultural and food production. On the other hand, households that are net food consumers - practising farming as a part-time activity and relying on employment mainly in the non-farm economy - are more prone to shocks such as price spikes that affect their purchasing power. Households running small-scale agrifood businesses operate under greater constraints than their larger competitors due to more limited access to information, technology, capital, assets and institutions. They also risk being excluded from productive assets and lucrative markets in the accelerating modernization of food supply chains.",
+    "metadata": {
+      "source_file": "2021_pdf.pdf",
+      "year": 2021,
+      "page_number": 21,
+      "section": "ROBUST RURAL LIVELIHOODS STRENGTHEN ENTIRE SYSTEMS",
+      "chunk_type": "text"
+    }
+  },
+  {
+    "id": "a4eabc33fcccd4e2ab54179f26f2667b",
+    "text": "Helping rural households cope better with shocks and stresses\nRural households have developed a variety of strategies to navigate disruptions and strengthen resilience. At farm level, households respond to the unpredictable interplay between natural, technological and social factors by adjusting planting dates to cope with rainfall variability and investing in risk reduction by, for example, improving irrigation, drainage and pest control. A prominent strategy is diversifying production mixes, such as crop diversification and crop-livestock integration, but this foregoes specialization and raises the issue of a trade-off with efficiency. Households also diversify their sources of income through part-time employment in the rural non-farm economy and employ coping mechanisms for the aftermath of shocks by liquidating assets, taking out loans or drawing on savings and informal insurance based on community networks. However, coping strategies that reduce household assets run the risk of aggravating vulnerability by undermining future income-generating capacity.\nFAO's resilience index measurement and analysis (RIMA) model was used to identify the main factors underpinning resilience in rural households in 35\u00a0countries. Findings from 23\u00a0countries indicate that education, income diversification and cash transfers mainly drove gradual improvements in resilience capacity. Analysis of another 12\u00a0countries showed that in more than half of cases, the most important pillar of resilience was access to productive and non-productive assets. Also important to household resilience was adaptive capacity, which depended critically on education and human capacity development within the household. Access to basic services, such as improved sanitation and safe drinking water, and primary services, especially schools, hospitals and agricultural markets, provided important support to household resilience, particularly in very arid zones and in pastoralist households ( Figure 9 ).",
+    "metadata": {
+      "source_file": "2021_pdf.pdf",
+      "year": 2021,
+      "page_number": 22,
+      "section": "Helping rural households cope better with shocks and stresses",
+      "chunk_type": "text"
+    }
+  },
+  {
+    "id": "e54f400a071286fac0914915a6a1ab93",
+    "text": "Rural households comprising mainly women pay the heaviest toll during and after shocks. Women tend to have much less access than men to land and other assets that are crucial for resilience. Children are particularly vulnerable to shocks and stresses, which increase the rates of stunting and underweight among children under two years of age. Since child nutrition status is associated with performance in cognitive tests, school attainment and labour market outcomes later in life, shocks may generate substantial, long-term economic costs to both individuals and society.",
+    "metadata": {
+      "source_file": "2021_pdf.pdf",
+      "year": 2021,
+      "page_number": 22,
+      "section": "Helping rural households cope better with shocks and stresses",
+      "chunk_type": "text"
+    }
+  },
+  {
+    "id": "460d2755d2f504c9da448168df1d9c37",
+    "text": "Small-scale producers need organization, sustainable practices and social protection\nTo stay competitive and protect their livelihoods, small-scale agricultural producers need to be well integrated in supply chains for food, inputs and services. Producer associations and cooperatives reinforce livelihoods by allowing the pooling of resources to achieve scale, facilitating access to productive resources, and enhancing marketing power. Coordination with other actors is also key to managing market risks. Mutual benefits can be achieved, for example, through forward contracts: farmers receive guaranteed prices for their outputs regardless of market conditions, while processors and distributors receive products of a desired quality.\nFarming households are increasingly adopting more sustainable production practices such as agroecology and climate-smart agriculture. An important element of agroecology is food and agricultural biodiversity, which boosts resilience to shocks and stresses. Climate-smart agriculture enhances food security and livelihoods while promoting climate change adaptation and mitigation. These concepts recognize that conventional mainstream agriculture cannot feed the growing world population sustainably because it degrades the natural resource base.",
+    "metadata": {
+      "source_file": "2021_pdf.pdf",
+      "year": 2021,
+      "page_number": 22,
+      "section": "Small-scale producers need organization, sustainable practices and social protection",
+      "chunk_type": "text"
+    }
+  },
+  {
+    "id": "12cca788e453566e1568ddc17edf6368",
+    "text": "Social protection programmes now emphasize reducing risks and the harmful effects of shocks on vulnerable livelihoods. Social protection supports low-income farming households in adopting more profitable, but also riskier, economic activities and provides an alternative to negative coping strategies. Programmes that provide social protection and productive support are highly complementary and their implementation is increasing in rural areas.",
+    "metadata": {
+      "source_file": "2021_pdf.pdf",
+      "year": 2021,
+      "page_number": 23,
+      "section": "Small-scale producers need organization, sustainable practices and social protection",
+      "chunk_type": "text"
+    }
+  },
+  {
+    "id": "54a4411a29fb82a254f54c71fbcd66a1",
+    "text": "GUIDING PRINCIPLE FOR POLICYMAKERS: PREPARE FOR DISRUPTION",
+    "metadata": {
+      "source_file": "2021_pdf.pdf",
+      "year": 2021,
+      "page_number": 24,
+      "section": "GUIDING PRINCIPLE FOR POLICYMAKERS: PREPARE FOR DISRUPTION",
+      "chunk_type": "text"
+    }
+  },
+  {
+    "id": "9c20e07a7a147e804a09f18db3f51010",
+    "text": "Diversity in food sources and output markets creates multiple pathways for absorbing shocks\nIn a multi-risk environment, preparing for the unknown requires careful assessment of the structural characteristics of systems, including their diversity of pathways and connectivity ( Table 5 ). Policies and investments need to recognize the distinction between risk and uncertainty. Managing risk typically involves reducing exposure and vulnerability to a specific adverse event. Managing uncertainty, on the other hand, requires that systems have sufficient diversity of actors and responses to maintain their core functions should an unforeseen shock materialize. Both approaches are needed and are complementary.\nKey to building the absorptive capacity of agrifood systems is diversity in all its forms. Importing diversified foods from different countries with heterogeneous socio-economic and climatic profiles helps diversify the risks and reduce vulnerability to external shocks. International efforts to overcome trade barriers between countries may be needed. In countries where most food is produced and traded domestically, diversifying domestic production and imports, as well as stocks, will be essential.",
+    "metadata": {
+      "source_file": "2021_pdf.pdf",
+      "year": 2021,
+      "page_number": 24,
+      "section": "Diversity in food sources and output markets creates multiple pathways for absorbing shocks",
+      "chunk_type": "text"
+    }
+  },
+  {
+    "id": "041a08420ab3132d279bd01649bd7689",
+    "text": "Well-connected agrifood systems overcome disturbances faster by shifting sources of supply and channels for transporting and marketing of food products, inputs and labour, as well as transmission channels for knowledge and financial resources. However, connectivity and diversification should be complemented with risk management. For example, disasters and crises can impact on infrastructure and services. It is important, therefore, to assess, protect and risk-proof infrastructure and to develop new risk-sensitive and climate-resilient infrastructure.",
+    "metadata": {
+      "source_file": "2021_pdf.pdf",
+      "year": 2021,
+      "page_number": 24,
+      "section": "Diversity in food sources and output markets creates multiple pathways for absorbing shocks",
+      "chunk_type": "text"
+    }
+  },
+  {
+    "id": "2b3fcea61f6ca47c8a5c7d03f99bf926",
+    "text": "The heterogeneity of farms and businesses must be recognized\nPolicies and interventions should facilitate a mix of traditional, transitional and modern food supply chains, which can buffer shocks and stresses of different types. Improvements in risk management and early warning capacity may be needed to help predict shocks and their impacts. To enhance decision-making, government at various levels should work with academia, research centres, civil society and the private sector and make data available and accessible for analysis throughout systems. Subnational and local multi-risk \u00bb",
+    "metadata": {
+      "source_file": "2021_pdf.pdf",
+      "year": 2021,
+      "page_number": 24,
+      "section": "The heterogeneity of farms and businesses must be recognized",
+      "chunk_type": "text"
+    }
+  },
+  {
+    "id": "619a0ee80a17ac540d3b57fe8e6b549b",
+    "text": "THE STATE OF FOOD AND AGRICULTURE 2021 IN BRIEF",
+    "metadata": {
+      "source_file": "2021_pdf.pdf",
+      "year": 2021,
+      "page_number": 25,
+      "section": "THE STATE OF FOOD AND AGRICULTURE 2021 IN BRIEF",
+      "chunk_type": "text"
+    }
+  },
+  {
+    "id": "1a2ebc0b033e604839270038d7ee2f63",
+    "text": "|                                                                              | SHOCKS DIFFICULT TO FORESEE                                                                                                                                                                                                                                                       |                                                                                                                                                                              | MORE PREDICTABLE SHOCKS                                                                                                                                                                                                                                                                                            |\n|------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|\n| CONTEXTUAL FACTORS                                                           | } Promote gender equality and support youth } Pursue policies and regulation to protect the environment (water, land, biodiversity, fisheries and forests) } Safeguard macroeconomic stability } Ensure broad access to financial services } Support indigenous knowledge systems | } Encourage and promote effective partnerships for sustainable development } Promote an open, inclusive and equitable multilateral trading system                            | } Prepare and implement national adaptation plans for mitigating and adapting to climate change } Ensure well-coordinated and coherent policies for long- term macroeconomic stability                                                                                                                             |\n| NATIONAL AGRIFOOD SYSTEMS                                                    | } Ensure diversity of food production, market channels and trade partners (both domestic and external)                                                                                                                                                                            | } Invest in robust and redundant food transport networks } Invest in infrastructural connections to international markets (e.g. ports)                                       | } Promote disaster risk reduction and disaster risk assessment } Prepare national plans for drought management } Invest in food safety management systems } Carry out multi-risk assessments within and across sectors and levels } Adopt a One Health                                                             |\n| FOOD SUPPLY CHAINS AND ACTORS                                                | } Allow for a mix of traditional, transitional, and modern food supply chains, including short, local food supply chains } Promote inclusiveness for SMAEs                                                                                                                        | } Diversify sources of supply and output markets } Enable and invest in stronger rural-urban linkages, especially for short supply chains } Expand and improve access to ICT | } Ensure timely forecasts and tools for detecting early risk signals } Establish and improve early warning systems                                                                                                                                                                                                 |\n| HOUSEHOLDS AND LIVELIHOODS (small-scale producers and vulnerable households) | } Support the diversification of on- and off-farm income sources } Promote good agricultural approaches and practices } Expand access to credit and insurance to the most vulnerable                                                                                              | } Expand access to ICT and agricultural extension services } Support collective action by small producers to develop bargaining power                                        | } Promote access to productive assets } Expand access to social services and education } Implement targeted and timely social protection assistance for all vulnerable groups, including small- scale producers and the urban poor } Fund R&D relating to agricultural adaptation strategies (e.g. climate change) |",
+    "metadata": {
+      "source_file": "2021_pdf.pdf",
+      "year": 2021,
+      "page_number": 25,
+      "section": "THE STATE OF FOOD AND AGRICULTURE 2021 IN BRIEF",
+      "chunk_type": "table"
+    }
+  },
+  {
+    "id": "d1769069c0a8016a583516410fc5c3ed",
+    "text": "TABLE 5   ENTRY POINTS TO MANAGE AGRIFOOD SYSTEMS' RISK AND UNCERTAINTY\nNOTE: ICT stands for information and communications technology, and R&D for research and development. SOURCE: FAO elaboration for the report.\nmanagement strategies may also be needed to address underlying vulnerabilities and risk drivers. \u00bb\nExisting disaster and risk management tools in national laws, policies and regulations could be tailored to food supply chains to help stakeholders function more effectively and collaboratively within and across sectors. Policies also need to create an enabling environment to help producers and agribusinesses adopt resilience-enhancing business tools.",
+    "metadata": {
+      "source_file": "2021_pdf.pdf",
+      "year": 2021,
+      "page_number": 25,
+      "section": "THE STATE OF FOOD AND AGRICULTURE 2021 IN BRIEF",
+      "chunk_type": "text"
+    }
+  },
+  {
+    "id": "cc1fb39f099a2db0c72c1a14a98fb019",
+    "text": "Risk management, crop insurance and social protection enhance household resilience\nHouseholds involved in small-scale agriculture and other primary agrifood production will benefit most from the logistical support, production innovations and inclusive governance of food supply chains. As extreme climatic events become more frequent and more pronounced, producers will also need access to agroclimatic disaster risk and early warning systems. Increasing their access to crop and weather insurance will enhance their ability to take out production loans and participate in more risky, higher-return farming activities.\nRisk-informed and shock-responsive social protection systems may be needed to provide support not only to routine beneficiaries, but also at-risk and crisis-prone populations. They can expand the provision of benefits according to the emerging needs of potential beneficiaries and enable them to invest and engage in productive activities.\nEnsuring the sustainability of agrifood systems is an integral part of building resilience. Policies can promote systems' sustainability by recognizing its role in stewardship of the natural environment, such as through agroecology and other resource-conserving practices.",
+    "metadata": {
+      "source_file": "2021_pdf.pdf",
+      "year": 2021,
+      "page_number": 26,
+      "section": "Risk management, crop insurance and social protection enhance household resilience",
+      "chunk_type": "text"
+    }
+  },
+  {
+    "id": "149c6a71b4255fce16b32bb0ed5fd1bb",
+    "text": "To avoid implementing restrictions that hurt agrifood systems' actors, policymakers must understand how systems function and interact. Policy coherence is essential. Subsidies are a case in point: these can provide immediate and short-term relief to agricultural producers, but reduce their capacity to adapt to shocks when they occur. Policies also need to be fiscally sustainable. To meet the challenge of policy coherence, government institutions across all relevant sectors and different layers must be involved. n",
+    "metadata": {
+      "source_file": "2021_pdf.pdf",
+      "year": 2021,
+      "page_number": 26,
+      "section": "Risk management, crop insurance and social protection enhance household resilience",
+      "chunk_type": "text"
+    }
+  },
+  {
+    "id": "6f1a96be6ac2790e11c829d21c282675",
+    "text": "I N   B R I E F",
+    "metadata": {
+      "source_file": "2023_pdf.pdf",
+      "year": 2023,
+      "page_number": 1,
+      "section": "",
+      "chunk_type": "text"
+    }
+  },
+  {
+    "id": "fbbf16e786aaeb06a2e32c5ef966b7f7",
+    "text": "FOOD AND AGRICULTURE THE STATE OF\nREVEALING THE TRUE COST OF FOOD TO TRANSFORM AGRIFOOD SYSTEMS",
+    "metadata": {
+      "source_file": "2023_pdf.pdf",
+      "year": 2023,
+      "page_number": 1,
+      "section": "FOOD AND AGRICULTURE THE STATE OF",
+      "chunk_type": "text"
+    }
+  },
+  {
+    "id": "5942376e14cd51a2e94a6fd32ec1e8b7",
+    "text": "Required citation:\nFAO. 2023. In Brief to The State of Food and Agriculture 2023. Revealing the true cost of food to transform agrifood systems . Rome. https://doi.org/10.4060/cc7937en\nThis booklet contains the key messages and content from the publication The State of Food and Agriculture 2023 . The numbering of figures corresponds to that publication.\nCOVER PHOTOGRAPH \u00a9Curioso.Photography/Shutterstock.com SPAIN. Fruit market in La Boqueria marketplace in Barcelona.",
+    "metadata": {
+      "source_file": "2023_pdf.pdf",
+      "year": 2023,
+      "page_number": 2,
+      "section": "Required citation:",
+      "chunk_type": "text"
+    }
+  },
+  {
+    "id": "5f1e9ed4614288d49007efc6405d38c7",
+    "text": "CORE MESSAGES\n1 The value of agrifood systems is not in doubt. They provide nourishment, sustain economies and shape cultural identities. However, one must also consider the environmental, social and health hidden costs associated with these systems.\n2 True cost accounting allows the estimation of the hidden costs generated by market, institutional and policy failures. It provides decision-makers with the evidence needed to correct these failures and transform agrifood systems for the better.\n3 True cost accounting for decision-making builds on a long tradition of economic valuation; however, a lack of availability of high-quality data, on both hidden costs and the costs of taking action, often limits its application.\n4 This report proposes a two-phase assessment process, relying first on national-level true cost accounting assessments to raise awareness (presented in this report) and then moving towards in-depth and targeted evaluations to prioritize solutions and guide transformative actions (which will be the focus of the 2024 edition of the report).\n5 This year's report presents a first attempt at a national-level assessment for 154 countries. Even with large uncertainty and excluding some impacts, there is a very high degree of confidence that the global quantified hidden costs of agrifood systems amount to 10 trillion dollars or more at 2020 purchasing power parity (PPP), revealing the urgent need to factor these costs into decision-making to transform agrifood systems.",
+    "metadata": {
+      "source_file": "2023_pdf.pdf",
+      "year": 2023,
+      "page_number": 4,
+      "section": "CORE MESSAGES",
+      "chunk_type": "text"
+    }
+  },
+  {
+    "id": "f237522e7853fb52767cc42215b39b70",
+    "text": "6 Globally, the dominant quantified hidden costs are those arising from dietary patterns which lead to diseases and lower labour productivity. These health-related costs exhibit considerable variation across countries, but are most prominent in high- and middle-income countries.\n7 The environmental hidden costs, while not exhaustive, constitute over 20 percent of the quantified hidden costs and are equivalent to almost one-third of agricultural value added. They are mostly associated with greenhouse gas (GHG) and nitrogen emissions and are relevant across all country income groups.\n8 Hidden costs appear to be a greater burden in low-income countries, where they are estimated to amount, on average, to 27 percent of gross domestic product (GDP), compared with 11 percent in middle-income countries and 8 percent in high-income countries.\n9 Addressing poverty and undernourishment remains a priority in low-income countries, as they account for about half of the total hidden costs quantified in these countries.\n10 The new national-level estimates are a first step in raising awareness, even if they are incomplete and involve a high degree of uncertainty. Targeted true cost accounting assessments that also look at the cost of different abatement actions - the focus of next year's report - are needed to inform decision-makers on how to leverage policy, regulation, standards and private capital for a transition towards sustainable agrifood systems.",
+    "metadata": {
+      "source_file": "2023_pdf.pdf",
+      "year": 2023,
+      "page_number": 4,
+      "section": "CORE MESSAGES",
+      "chunk_type": "text"
+    }
+  },
+  {
+    "id": "2b3092190ff5d59b4b535ba4d8692a35",
+    "text": "11 For true cost accounting assessments at scale, innovations in research and data, as well as investments in data collection and capacity building, are needed to scale the application of true cost accounting, especially in low- and middle-income countries, so that it can become a viable tool for informing decision- and policymaking in a transparent and consistent way.",
+    "metadata": {
+      "source_file": "2023_pdf.pdf",
+      "year": 2023,
+      "page_number": 5,
+      "section": "CORE MESSAGES",
+      "chunk_type": "text"
+    }
+  },
+  {
+    "id": "18c32c7823e49bd66761e752c4a8a7f1",
+    "text": "FOREWORD\nI n the face of escalating global challenges - lack of food availability, food accessibility and food affordability due to the climate crisis, biodiversity loss, economic slowdowns and downturns, worsening poverty, and other overlapping crises - we find ourselves standing at a critical juncture. The choices we make now, the priorities we set and the solutions we implement will determine the trajectory of our shared future. Consequently, the decisions we make about global agrifood systems must acknowledge these interrelated challenges.\nThere is increased international consensus that transforming agrifood systems to increase their efficiency, inclusiveness, resilience, and sustainability is an essential comprehensive design for realizing the 2030 Agenda for Sustainable Development. Momentum for change led to the first ever United Nations Food Systems Summit (UNFSS), convened by the UN Secretary-General (UNSG) in September 2021, followed by the UN Food Systems Summit + 2 Stocktaking Moment (UNFSS+2), hosted by the Italian Government in the Food and Agriculture Organization of the United Nations (FAO) in late July 2023. These meetings highlighted strong political will and stakeholder support for innovative solutions and strategies to transform agrifood systems and leverage those changes to deliver progress on all the Sustainable Development Goals.",
+    "metadata": {
+      "source_file": "2023_pdf.pdf",
+      "year": 2023,
+      "page_number": 6,
+      "section": "FOREWORD",
+      "chunk_type": "text"
+    }
+  },
+  {
+    "id": "c638f2213eabee5204d0688b4360c217",
+    "text": "To achieve these goals, including FAO's vision to transform agrifood systems for better production, better nutrition, a better environment, and a better life for all, leaving no one behind , it is vital that the impacts of our actions within these systems be transparent. FAO is responding to this essential need by dedicating two consecutive issues of The State of Food and Agriculture - for the first time since this flagship publication was launched in 1947 - to uncovering the true impacts, both positive and negative, of global agrifood systems for informed decision-making.\nThis year's report introduces true cost accounting (TCA) as an approach to uncovering the hidden impacts of our agrifood systems on the environment, health, and livelihoods, so that agrifood systems actors are better informed and prepared before making decisions. There is always concern that if we consider all the hidden costs of producing food, prices will go up, but integrating these costs in the decision-making process, as well as in the incentives faced by producers and consumers, is part of a much larger process of agrifood systems transformation. TCA is about supporting the right investment decisions by countries and the private sector, to reduce existing costs instead of perpetuating them.",
+    "metadata": {
+      "source_file": "2023_pdf.pdf",
+      "year": 2023,
+      "page_number": 6,
+      "section": "FOREWORD",
+      "chunk_type": "text"
+    }
+  },
+  {
+    "id": "f6dc4e0f5bb5f8ae5db8b3213f1da3ee",
+    "text": "The 2023 report further highlights the methodological and data challenges that need to be addressed for greater adoption of TCA, especially in low- and lower-middle-income countries. It quantifies, to the extent possible, the hidden costs of national agrifood systems in a consistent and comparable way for 154\u00a0countries. These preliminary results cover hidden costs from greenhouse gas emissions, nitrogen emissions, blue water use, land-use transitions, and poverty, as well as losses in productivity caused by unhealthy dietary patterns and undernourishment.\nThe results we present in this report should not be viewed as a definitive assessment, but rather as a starting point for stimulating debate and dialogue. Indeed, while these results help us see the big picture of the hidden costs of agrifood systems, action to address these costs will have to be taken at country level. In this context, the next edition of The\u00a0State of Food and Agriculture will aim to improve upon this initial preliminary quantification and analysis using country-specific information and input from in-country stakeholders and experts. This can then inform the planning for more in-depth, tailored analyses to guide transformational policy actions and investments in specific countries.",
+    "metadata": {
+      "source_file": "2023_pdf.pdf",
+      "year": 2023,
+      "page_number": 6,
+      "section": "FOREWORD",
+      "chunk_type": "text"
+    }
+  },
+  {
+    "id": "8b21c883bd7006b3cb1ab6334821c08d",
+    "text": "The pressing need to incorporate hidden costs into our decision-making processes, as part of the broader effort to transform the way our agrifood systems function, is underscored by the striking figures that already emerge from this year's findings, despite their tentative nature and the aim of refinement in 2024. Preliminary results strongly suggest that the global hidden costs of our agrifood systems - despite the exclusion of certain impacts and a considerable degree of uncertainty - exceed USD\u00a010\u00a0trillion.\nOne of the most glaring findings is the disproportionate burden of these hidden costs on low-income countries. Here, hidden costs account for, on average, 27\u00a0percent of gross domestic product, primarily due to the impacts of poverty and undernourishment.\nCompared with, on average, 11\u00a0percent in middle-income countries and 8\u00a0percent in high-income countries, this reveals a stark economic disparity. Clearly, addressing poverty and undernourishment remains a priority for low-income countries, as these account for about half of all hidden costs quantified in these countries.\nProductivity losses from dietary patterns that lead to non-communicable diseases are the most significant contributor to the total hidden costs of agrifood systems and are particularly relevant for high- and upper-middle-income countries. Environmental hidden costs, which constitute more than 20 percent of total quantified hidden costs, correspond to nearly one-third of the value added by agriculture.",
+    "metadata": {
+      "source_file": "2023_pdf.pdf",
+      "year": 2023,
+      "page_number": 7,
+      "section": "FOREWORD",
+      "chunk_type": "text"
+    }
+  },
+  {
+    "id": "3238dd5b28a312b9bc347ec6ad1092d2",
+    "text": "Next year's edition of this report aims to provide case studies with more targeted assessments, linking hidden costs to actions that can be taken to reduce them. These consecutive editions are part of a broader strategy by FAO to integrate TCA into agrifood systems assessments and policy advice. The findings presented in the 2023 report underscore the urgent need for systemic transformation. They also reveal the potential of TCA as a catalyst for transformation - a tool for unveiling these hidden costs, informing policy, and improving the value proposition of agrifood systems.\nAs we turn the pages of this report and look forward to The State of Food and Agriculture 2024 advancing this work programme, let us remember that the future of our agrifood systems and, indeed, of our planet hinges on our willingness to appreciate all food producers big or small, to acknowledge these true costs and to understand how we all contribute to them. We all have a stake in acting upon them.\nIt is my sincere hope that this report will serve as a call to action for all stakeholders from policymakers and private-sector actors to researchers and consumers - and inspire a collective endeavour to transform our agrifood systems for the betterment of all.",
+    "metadata": {
+      "source_file": "2023_pdf.pdf",
+      "year": 2023,
+      "page_number": 8,
+      "section": "FOREWORD",
+      "chunk_type": "text"
+    }
+  },
+  {
+    "id": "1a751ecc0dcab380d0fbfcfe1a5ef068",
+    "text": "Qu Dongyu FAO Director-General\nOn a day-to-day basis, people, businesses and governments do not always know the impact of their decisions on the sustainability of agrifood systems - be they positive or negative. On the one hand, agrifood systems generate vital benefits to society, not least because they produce the food that nourishes us and provide jobs and livelihoods to over a billion people. Consequently, the value to society of agrifood systems is probably well beyond what is measured in GDP. On the other hand, market, policy and institutional failures underpinning agrifood systems contribute to hidden costs, such as climate change, natural resource degradation and the unaffordability of healthy diets. The question then becomes: how do we transform agrifood systems so that they deliver even greater value to society?\nThis edition of The State of Food and Agriculture focuses on the true cost of agrifood systems. By introducing the concept of the hidden costs and benefits of agrifood systems and providing a framework through which these can be assessed, this report aims to initiate a process that will better prepare decision-makers for actions to steer agrifood systems towards environmental, social and economic sustainability.",
+    "metadata": {
+      "source_file": "2023_pdf.pdf",
+      "year": 2023,
+      "page_number": 8,
+      "section": "FOREWORD",
+      "chunk_type": "text"
+    }
+  },
+  {
+    "id": "68530c3ac6c1dea58646cff2e94b4a7e",
+    "text": "FACTORING THE COSTS AND BENEFITS OF AGRIFOOD SYSTEMS INTO DECISIONS\nInternational consensus has grown around the idea that transforming agrifood systems - towards greater efficiency, resilience, inclusiveness and sustainability - is an essential condition for realizing the 2030 Agenda for Sustainable Development. In this regard, folding a holistic assessment of agrifood systems into the process of decision-making is critical to achieving many, if not all, of the Sustainable Development Goals.\nThe true cost accounting (TCA) approach creates an unprecedented opportunity for such comprehensive assessments. It is defined as a holistic and systemic approach to measure and value the environmental, social, health and economic costs and benefits generated by agrifood systems to facilitate improved decisions by policymakers, businesses, farmers, investors and consumers.\nWhile the TCA approach is aspirational, as covering all hidden costs and benefits of agrifood systems is a massively resource- and data-intensive exercise, the aim is for policymakers and other stakeholders to avoid making decisions without a full assessment. In this regard, TCA enables decision-makers to pragmatically leverage already available data and information for an initial understanding of agrifood systems, including the most important data gaps, to better guide interventions.",
+    "metadata": {
+      "source_file": "2023_pdf.pdf",
+      "year": 2023,
+      "page_number": 10,
+      "section": "FACTORING THE COSTS AND BENEFITS OF AGRIFOOD SYSTEMS INTO DECISIONS",
+      "chunk_type": "text"
+    }
+  },
+  {
+    "id": "ff03817e020140b8717c517797245751",
+    "text": "Unpacking the impacts and dependencies of agrifood systems\nAgrifood systems are influenced by policy, business and consumer decisions. Their activities also depend on - as well as affect - natural, human, social and produced capitals, which form the foundation of human well-being, economic success and environmental sustainability ( Figure 1 ). For example, natural capital contributes biomass growth and freshwater to agrifood systems. In return, agrifood systems can negatively affect natural capital with GHG emissions and pollution. In contrast, if regenerative agriculture is used, production practices can contribute to ecosystem restoration. Social capital can contribute to agrifood systems through cultural knowledge and shape customs of access to resources such as land, while agrifood systems produce food security and nutrition (or food insecurity and malnutrition) in return, depending on their efficiency, resilience and inclusiveness. Produced capital contributes research and development, while agrifood systems generate income, profits, rent and taxes in return.\nWhile these flows seem intuitive, little has been done to measure them and manage their impacts, with the exception of produced capital. Data that are commonly included in economic assessments pertain to the flows and impacts of produced capital and, to some extent, human capital (for example, labour and wages), which are transacted through market mechanisms and",
+    "metadata": {
+      "source_file": "2023_pdf.pdf",
+      "year": 2023,
+      "page_number": 10,
+      "section": "Unpacking the impacts and dependencies of agrifood systems",
+      "chunk_type": "text"
+    }
+  },
+  {
+    "id": "09522d4f42eff6514d90e46290c3b3d3",
+    "text": "\u00bb",
+    "metadata": {
+      "source_file": "2023_pdf.pdf",
+      "year": 2023,
+      "page_number": 10,
+      "section": "Unpacking the impacts and dependencies of agrifood systems",
+      "chunk_type": "text"
+    }
+  },
+  {
+    "id": "1882a4855104d8ed39a9587d6350c8d2",
+    "text": "FIGURE 1 HOW ASSESSMENTS OF CAPITAL FLOWS CAN INFORM LEVERS FOR AGRIFOOD SYSTEMS TRANSFORMATION\nSOURCE: Adapted from FAO, IFAD, UNICEF, WFP & WHO. 2022. The State of Food Security and Nutrition in the World 2022. Repurposing food and agricultural policies to make healthy diets more affordable . Rome, FAO. https://doi.org/10.4060/cc0639en; TEEB. 2018. TEEB for Agriculture & Food: Scientific and Economic Foundations . Geneva, Switzerland, UN Environment. https://teebweb.org/wp-content/ uploads/2018/11/Foundations_Report_Final_October.pdf\n\u00bb therefore easily observed, measured and quantified. Flows and impacts related to natural, social and (part of) human capital, in contrast, are not, so their inclusion in economic assessments is largely partial and not systematic.\nWhen decision-makers lack a full assessment of the agrifood systems activities impacting capital stocks and flows - for example, relating to ecosystem services - the resulting knowledge gap can hinder progress towards more sustainable agrifood systems. This is especially so because, although some positive progress has been made towards improved food security and nutrition, negative impacts have become increasingly significant. Negative impacts that are not reflected in the market price of a product or a service are referred to in this report as hidden costs . For the sake of simplicity - and given that most benefits are likely to be internalized by markets - the term 'hidden costs' herein encompasses net hidden costs, thus also including hidden benefits expressed as negative hidden costs.",
+    "metadata": {
+      "source_file": "2023_pdf.pdf",
+      "year": 2023,
+      "page_number": 11,
+      "section": "FIGURE 1 HOW ASSESSMENTS OF CAPITAL FLOWS CAN INFORM LEVERS FOR AGRIFOOD SYSTEMS TRANSFORMATION",
+      "chunk_type": "text"
+    }
+  },
+  {
+    "id": "bc7e059a8df266f9b8605bcdfd4a78b4",
+    "text": "Integrating all of the hidden costs and benefits into decision-making processes is not an easy task. Decision-makers face conflicting objectives, and addressing the hidden costs of agrifood systems can require significant changes to current production and consumption practices. This may be met with resistance from governments, businesses, producers and consumers, who may prefer the status quo for fear of high transition costs or changes in habits, culture or traditions.\nAnother reason for resistance to change is the fact that trade-offs may arise. For example, the use of agrochemicals to increase productivity can reduce poverty, but also lead to ecological degradation over time. This makes policy decisions more complicated. There is also a significant disparity between who receives the benefits of agrifood systems globally and who pays the costs, that is, the distributional impacts of the transition to new patterns of production and consumption.\nResistance to change can also be driven by a dearth of sufficient data and information on, for example, the costs of\u00a0policy change (that is, the abatement costs). This raises the issue of valuing costs in a way that is practical. Investing resources in achieving the disclosure of relevant information should be prioritized.",
+    "metadata": {
+      "source_file": "2023_pdf.pdf",
+      "year": 2023,
+      "page_number": 12,
+      "section": "FIGURE 1 HOW ASSESSMENTS OF CAPITAL FLOWS CAN INFORM LEVERS FOR AGRIFOOD SYSTEMS TRANSFORMATION",
+      "chunk_type": "text"
+    }
+  },
+  {
+    "id": "aeccd207d2f3ae5ceee24be145a62b3d",
+    "text": "A proposed two-phase assessment using true cost accounting\nAgainst this backdrop, this report proposes a two-phase assessment using TCA to provide decision-makers with a comprehensive understanding of agrifood systems and identify intervention areas to improve their sustainability ( Figure\u00a03 ). The first phase entails undertaking initial national-level assessments that analyse and quantify as much as possible the hidden costs of agrifood systems across the different capitals using readily available data. The main role of the first phase is to raise awareness about the magnitude of the challenges.\nThe second phase is devoted to in-depth assessments targeting specific components, value chains or sectors of agrifood systems to guide transformational policy actions and investments in a specific country. The selection can be inspired by the results of the first phase, but can also be guided by country priorities per consultations with relevant stakeholders. The stakeholders involved may vary by context, but they are generally policymakers, research and accounting institutions, and representatives of key actors in agrifood systems, such as agricultural producers, processors and distributors.",
+    "metadata": {
+      "source_file": "2023_pdf.pdf",
+      "year": 2023,
+      "page_number": 12,
+      "section": "A proposed two-phase assessment using true cost accounting",
+      "chunk_type": "text"
+    }
+  },
+  {
+    "id": "ac9a6331ad4f985e6ec76081fa74b1a2",
+    "text": "PRELIMINARY ASSESSMENT OF THE HIDDEN COSTS OF AGRIFOOD SYSTEMS FOR 154\u00a0COUNTRIES\nTo date, there have been various attempts to estimate the hidden costs associated with global agrifood systems. Two studies, by the Food and Land Use Coalition (2019) and Hendricks et al. (2023), in particular, conclude that the magnitude of hidden costs is sizeable relative to the value of food products transacted in markets. Despite their comprehensiveness, however, both studies are aggregate in nature and do not provide estimates at a national level.\nAgainst this background, and as a starting point for the first phase of the two-phase process, a preliminary TCA analysis was conducted for this report to quantify the hidden costs of agrifood systems for 154\u00a0countries. It uses national-level data to model impacts and combines these with monetary estimates to value (monetize) the hidden costs. This enables the results to be aggregated and compared on different dimensions and geographical scales and to be used as a foundation for dialogue with decision-makers.\nHidden benefits are captured as negative hidden costs. However, because food holds intangible value for example, in terms of cultural identity - some benefits cannot be monetized, so are excluded from the analysis. Some hidden costs have also been omitted due to data gaps, for example, costs associated with child stunting, pesticide exposure, land degradation, antimicrobial resistance and illness from unsafe food.",
+    "metadata": {
+      "source_file": "2023_pdf.pdf",
+      "year": 2023,
+      "page_number": 15,
+      "section": "PRELIMINARY ASSESSMENT OF THE HIDDEN COSTS OF AGRIFOOD SYSTEMS FOR 154\u00a0COUNTRIES",
+      "chunk_type": "text"
+    }
+  },
+  {
+    "id": "b7f5e479cf23678a15e641e02229f1ef",
+    "text": "Therefore, the quantified hidden costs include GHG and nitrogen emissions, water use, and land-use change (environmental pathway); losses in productivity due to unhealthy dietary patterns (health pathway); and poverty and productivity losses associated with undernourishment (social pathway) ( Figure\u00a05 ).\nThis report estimates that the global quantified hidden costs of agrifood systems were approximately 12.7\u00a0trillion 2020 PPP\u00a0dollars in 2020 ( Figure\u00a06 ). When compared to the value of the world's economy, these are equivalent to almost 10\u00a0percent of global GDP PPP in 2020. Per day, these costs are equivalent to 35\u00a0billion 2020 PPP dollars.\nThese estimates take into account the large uncertainty in cost calculations: it is estimated that global hidden costs have a 95\u00a0percent chance of being 10.8\u00a0trillion 2020 PPP\u00a0dollars or higher. Uncertainty was largest for environmental hidden costs, due to a lack of knowledge about the impact of nitrogen emissions on ecosystem services. Yet, even the lower bound reveals the undeniable urgency of agrifood systems transformation.\nThe majority of hidden costs are generated in upper-middle-income countries (39\u00a0percent of total quantified",
+    "metadata": {
+      "source_file": "2023_pdf.pdf",
+      "year": 2023,
+      "page_number": 15,
+      "section": "PRELIMINARY ASSESSMENT OF THE HIDDEN COSTS OF AGRIFOOD SYSTEMS FOR 154\u00a0COUNTRIES",
+      "chunk_type": "text"
+    }
+  },
+  {
+    "id": "a84bccc44d1d804af1ad33d5bc4d7696",
+    "text": "FIGURE 5 SCOPE OF THE ANALYSIS: AGRIFOOD SYSTEMS STAGES AND PATHWAYS THROUGH WHICH HIDDEN COSTS MANIFEST\nthe analysis\nNOTES: GHG = greenhouse gas. For more information on the scope of the analysis, data sources and valuation, see Annex 1 in the full report. SOURCE: Lord, S. 2023. Hidden costs of agrifood systems and recent trends from 2016 to 2023 -Background paper for The State of Food and Agriculture 2023 . FAO Agricultural Development Economics Technical Study, No. 31. Rome, FAO.\nhidden costs) and high-income countries (36\u00a0percent). Lower-middle-income countries account for 22\u00a0percent, while low-income countries make up 3\u00a0percent ( Figure 7 ).\nHidden costs differ not only in their magnitude, but also in their composition by income level. In all country groups apart from low income, productivity losses from dietary patterns that lead to non-communicable diseases are the most significant contributor to agrifood systems damages, followed by environmental costs. Unsurprisingly, social hidden costs are the main issue in low-income countries (more than 50\u00a0percent of all quantified hidden costs) .\nPresenting hidden costs as a share of GDP gives a better sense of the burden placed on national economies and provides an indication as to where to prioritize international resources to address these costs ( Figure 8 ). This share is highest in low-income countries, where it averages 27\u00a0percent, but can surpass 75\u00a0percent. This signals that improving agrifood systems in low-income countries will be instrumental in addressing these hidden costs, especially those related to poverty and undernourishment, which alone are equivalent to 14\u00a0percent of GDP. The ratio of hidden costs to GDP is 12\u00a0percent and 11\u00a0percent in lower- and upper-middle-income countries, respectively. However, social hidden costs are of notable relevance only in lower-middle-income countries. In both upper-middle- and high-income countries, most hidden costs come from unhealthy dietary patterns ( Figure\u00a09 ).",
+    "metadata": {
+      "source_file": "2023_pdf.pdf",
+      "year": 2023,
+      "page_number": 16,
+      "section": "FIGURE 5 SCOPE OF THE ANALYSIS: AGRIFOOD SYSTEMS STAGES AND PATHWAYS THROUGH WHICH HIDDEN COSTS MANIFEST",
+      "chunk_type": "text"
+    }
+  },
+  {
+    "id": "d841a1b65523976940c853de4c740eeb",
+    "text": "Quantifying hidden costs for\u00a0policy\u00a0action\nThe hidden costs described are meant to help identify entry points for the prioritization of interventions and investments. In this respect, the first step should be to identify where in a given agrifood system hidden costs are more significant and due to what activities. Starting with the environmental dimension, estimates suggest that these costs occur mostly in primary production, with pre- and post-production costs comprising less than 2\u00a0percent of total quantified hidden costs. In other words, the primary sector should be seen as the main entry point for effecting change in environmental pathways. Globally, hidden costs from \u00bb\nSUMMARY",
+    "metadata": {
+      "source_file": "2023_pdf.pdf",
+      "year": 2023,
+      "page_number": 17,
+      "section": "Quantifying hidden costs for\u00a0policy\u00a0action",
+      "chunk_type": "text"
+    }
+  },
+  {
+    "id": "1bc6246c11ea11b010dde3a499bfbef0",
+    "text": "FIGURE 7 TOTAL QUANTIFIED HIDDEN COSTS OF AGRIFOOD SYSTEMS BY INCOME GROUP\nNOTE: Health hidden costs are captured by unhealthy dietary patterns only.\nSOURCE: Adapted from Lord, S. 2023. Hidden costs of agrifood systems and recent trends from 2016 to 2023 -Background paper for The State of Food and Agriculture 2023 . FAO Agricultural Development Economics Technical Study, No. 31. Rome, FAO.",
+    "metadata": {
+      "source_file": "2023_pdf.pdf",
+      "year": 2023,
+      "page_number": 18,
+      "section": "FIGURE 7 TOTAL QUANTIFIED HIDDEN COSTS OF AGRIFOOD SYSTEMS BY INCOME GROUP",
+      "chunk_type": "text"
+    }
+  },
+  {
+    "id": "44abc6661bb1c7ac74894564c37778a0",
+    "text": "FIGURE 8 SHARE OF QUANTIFIED HIDDEN COSTS OF AGRIFOOD SYSTEMS TO GDP BY INCOME GROUP (HIDDEN COSTS PER CAPITA ON THE RIGHT-HAND SIDE)\nNOTE: Health hidden costs are captured by unhealthy dietary patterns only.\nSOURCE: Adapted from Lord, S. 2023. Hidden costs of agrifood systems and recent trends from 2016 to 2023 -Background paper for The State of Food and Agriculture 2023 . FAO Agricultural Development Economics Technical Study, No. 31. Rome, FAO.",
+    "metadata": {
+      "source_file": "2023_pdf.pdf",
+      "year": 2023,
+      "page_number": 18,
+      "section": "FIGURE 8 SHARE OF QUANTIFIED HIDDEN COSTS OF AGRIFOOD SYSTEMS TO GDP BY INCOME GROUP (HIDDEN COSTS PER CAPITA ON THE RIGHT-HAND SIDE)",
+      "chunk_type": "text"
+    }
+  },
+  {
+    "id": "6b83983d242fb7eecbb0059f5c19192a",
+    "text": "FIGURE 9 QUANTIFIED HIDDEN COSTS OF AGRIFOOD SYSTEMS BY SUBCATEGORY FOR SELECTED COUNTRIES BY INCOME LEVEL (SHARE OF HIDDEN COSTS TO GDP [2020 PPP DOLLARS] ON THE RIGHT-HAND SIDE)\nNOTES: Countries were selected based on population, geography and relevance of the agrifood sector. See Annex 2 in the full report for the results of the full set of countries.\nSOURCE: Adapted from Lord, S. 2023. Hidden costs of agrifood systems and recent trends from 2016 to 2023 -Background paper for The State of Food and Agriculture 2023 . FAO Agricultural Development Economics Technical Study, No. 31. Rome, FAO.\nagriculture - through environmental pathways - are equivalent to almost one-third of agricultural value added. \u00bb\nFor some countries the focus will likely be on the vulnerable actors and specifically on the contribution of agrifood systems to moderate poverty that is, the overall distributional failure of sufficient revenues. The report finds that, to avoid distributional failure costs in agrifood systems, the incomes of the moderately poor working in agrifood systems need to increase, on average, by 57\u00a0percent in low-income countries and 27\u00a0percent in lower-middle-income countries.\nAnother area that emerged as clearly important is that of average productivity losses per person from dietary intake. Globally, this value is equivalent to 7\u00a0percent of GDP PPP in 2020; low-income countries report the lowest value (4\u00a0percent), while other income categories report 7\u00a0percent or higher.",
+    "metadata": {
+      "source_file": "2023_pdf.pdf",
+      "year": 2023,
+      "page_number": 19,
+      "section": "FIGURE 9 QUANTIFIED HIDDEN COSTS OF AGRIFOOD SYSTEMS BY SUBCATEGORY FOR SELECTED COUNTRIES BY INCOME LEVEL (SHARE OF HIDDEN COSTS TO GDP [2020 PPP DOLLARS] ON THE RIGHT-HAND SIDE)",
+      "chunk_type": "text"
+    }
+  },
+  {
+    "id": "60165057de2e15a5a392096b42bc1e41",
+    "text": "Overall, the results suggest that the quantified hidden costs associated with agrifood systems are substantial for all countries, even after accounting for uncertainty. They reveal the magnitude of transformation required but do not measure the cost of mitigating or preventing the different challenges, nor do they express whether it is feasible to do so. Rather, they indicate the relative contributions of various activities or pollutants and highlight areas for further investigation in targeted assessments to fill data gaps and understand the abatement costs. Only with such targeted assessments is it possible to guide interventions by both public and private entities to transform agrifood systems for the better.",
+    "metadata": {
+      "source_file": "2023_pdf.pdf",
+      "year": 2023,
+      "page_number": 20,
+      "section": "FIGURE 9 QUANTIFIED HIDDEN COSTS OF AGRIFOOD SYSTEMS BY SUBCATEGORY FOR SELECTED COUNTRIES BY INCOME LEVEL (SHARE OF HIDDEN COSTS TO GDP [2020 PPP DOLLARS] ON THE RIGHT-HAND SIDE)",
+      "chunk_type": "text"
+    }
+  },
+  {
+    "id": "cfdf657d3fd7c8e4c808da42992cb24b",
+    "text": "MOVING ON TO TARGETED TRUE COST ACCOUNTING ASSESSMENTS: THE SECOND PHASE OF A TWO-PHASE PROCESS\nThe results of this stocktaking exercise of national estimates are preliminary and therefore need to be complemented with more accurate and disaggregated data from targeted assessments. The objective of the second phase is to identify the potentially preferred transformational actions, comparing the costs and benefits of each while managing future options and trade-offs in order to allocate resources to the most feasible and cost-effective ones. This would then lead to implementation of policies, investments and other interventions to address the concerns identified ( Figure\u00a011 ).\nPolicy and scenario analyses have fundamental and complementary roles in targeted TCA assessments. Scenario analysis allows the comparison of potential future paths and assesses the impact and effectiveness of different policies and management options ( Figure\u00a013 ). Doing so is essential for identifying emerging issues from inaction, as well as synergies and trade-offs from action. Such trade-offs\n\u00bb\nB\nR\nI\nE\nF",
+    "metadata": {
+      "source_file": "2023_pdf.pdf",
+      "year": 2023,
+      "page_number": 20,
+      "section": "MOVING ON TO TARGETED TRUE COST ACCOUNTING ASSESSMENTS: THE SECOND PHASE OF A TWO-PHASE PROCESS",
+      "chunk_type": "text"
+    }
+  },
+  {
+    "id": "c0434b013a5f7caa4cdca830314417a1",
+    "text": "FIGURE 11 A FOUR-STEP PROCESS TO INITIATE AND SCALE UP TARGETED AGRIFOOD SYSTEMS ASSESSMENTS\nNOTES: AMR = antimicrobial resistance; IHME = Institute for Health Metrics and Evaluation; TCA = true cost accounting; WHO = World Health Organization.\nSOURCE: Adapted from Markandya, A. 2023. Accounting for the hidden costs of agrifood systems in data-scarce contexts -Background paper for The State of Food and Agriculture 2023 . FAO Agricultural Development Economics Working Paper, No. 23-12. Rome, FAO.",
+    "metadata": {
+      "source_file": "2023_pdf.pdf",
+      "year": 2023,
+      "page_number": 21,
+      "section": "FIGURE 11 A FOUR-STEP PROCESS TO INITIATE AND SCALE UP TARGETED AGRIFOOD SYSTEMS ASSESSMENTS",
+      "chunk_type": "text"
+    }
+  },
+  {
+    "id": "673b194e11d07e09490a0c660d753dd8",
+    "text": "FIGURE 13 THE ROLE OF SCENARIOS IN INFORMING POLICYMAKING\nSOURCE: Authors' own elaboration based on Bassi, A. 2023. A guide to applying TEEBAgriFood for policy assessment . Geneva, Switzerland, the Economics of Nature Unit, UNEP.\ncan then be carefully weighed to formulate stronger strategies and assess the effectiveness of different potential actions using cost-benefit analysis or cost-effectiveness analysis. \u00bb",
+    "metadata": {
+      "source_file": "2023_pdf.pdf",
+      "year": 2023,
+      "page_number": 22,
+      "section": "FIGURE 13 THE ROLE OF SCENARIOS IN INFORMING POLICYMAKING",
+      "chunk_type": "text"
+    }
+  },
+  {
+    "id": "ab56d3adb4d9221171260f8c522ed09f",
+    "text": "True cost accounting can nudge agrifood business and investment towards sustainability\nIt is unlikely that all issues can be addressed through policy alone. Agrifood systems are, at their core, private-sector endeavours, and the private sector will have to take on some of the responsibility for minimizing hidden costs. True cost accounting provides a framework for businesses to assess and manage their impacts and dependencies more comprehensively and accurately. By integrating TCA into everyday decision-making and management strategies, agrifood businesses can monitor and unlock opportunities at different stages of the supply chain, achieve sustainable production, attract private investment and avail of government incentives. When adopted by policy and backed by laws and regulations, TCA redefines key performance indicators and changes the bottom line of business success by including human, social and natural capitals. In brief, it redefines the concept of 'successful business'.\nA comprehensive assessment of costs and benefits with TCA can also help businesses mobilize financial resources for the transition to sustainability, respond to the growing demand for supply-chain transparency from consumers, and qualify for voluntary certifications (such as fair trade) and government incentives.",
+    "metadata": {
+      "source_file": "2023_pdf.pdf",
+      "year": 2023,
+      "page_number": 22,
+      "section": "True cost accounting can nudge agrifood business and investment towards sustainability",
+      "chunk_type": "text"
+    }
+  },
+  {
+    "id": "7b856de772e606d09a00584e8a69c412",
+    "text": "MAINSTREAMING TRUE COST ACCOUNTING FOR AGRIFOOD SYSTEMS TRANSFORMATION: OPPORTUNITIES AND CHALLENGES",
+    "metadata": {
+      "source_file": "2023_pdf.pdf",
+      "year": 2023,
+      "page_number": 23,
+      "section": "MAINSTREAMING TRUE COST ACCOUNTING FOR AGRIFOOD SYSTEMS TRANSFORMATION: OPPORTUNITIES AND CHALLENGES",
+      "chunk_type": "text"
+    }
+  },
+  {
+    "id": "c138c10b1ce48af0a9a531e567ab0c1e",
+    "text": "When based on TCA, levers can be\u00a0used\u00a0to improve agrifood systems\u00a0sustainability\nDifferent levers can influence the inner workings of agrifood systems: they can affect the supply side (production and intermediaries), the demand side (consumption) and public goods supporting agrifood systems ( Figure 15 ). When informed by TCA, levers can be redirected or reformed to support and scale up promising and emerging strategies for agrifood systems sustainability. The choice of lever will also depend on the results of scenario and policy analyses, context-specific needs, priorities and available resources. Beyond governments, other actors - research institutions, civil society organizations, businesses and financial institutions - also play significant roles in shaping the performance of agrifood systems. Likewise, other sectors outside agrifood systems (for example, the health care and energy sectors) need to be considered in the interim and in terms of synergies and trade-offs to create incentives that are coherent to this end.",
+    "metadata": {
+      "source_file": "2023_pdf.pdf",
+      "year": 2023,
+      "page_number": 23,
+      "section": "When based on TCA, levers can be\u00a0used\u00a0to improve agrifood systems\u00a0sustainability",
+      "chunk_type": "text"
+    }
+  },
+  {
+    "id": "696d82e6cc7b270090e74d7aeadac3b2",
+    "text": "Will addressing hidden costs raise the\u00a0price of food?\nA commonly asked question is whether addressing the hidden costs of agrifood systems will raise food prices. The basic premise is that it will depend on the hidden cost being addressed and the instruments being used. Addressing the social hidden costs from distributional failure, for instance, could improve productivity in the food and agriculture sector, exerting downward pressure on food prices, broadly benefiting consumers. Conversely, if producers are made to pay for measures (polluter pays principle) - for example, through taxes or regulations stipulating less environmentally harmful practices not complemented by advice on how to limit costs where a hidden cost occurs, then these will be passed down the",
+    "metadata": {
+      "source_file": "2023_pdf.pdf",
+      "year": 2023,
+      "page_number": 23,
+      "section": "Will addressing hidden costs raise the\u00a0price of food?",
+      "chunk_type": "text"
+    }
+  },
+  {
+    "id": "b3add9a74bdbf3e77e6a74ee6edf68c2",
+    "text": "FIGURE 15 LEVERS FOR AGRIFOOD SYSTEMS TRANSFORMATION",
+    "metadata": {
+      "source_file": "2023_pdf.pdf",
+      "year": 2023,
+      "page_number": 24,
+      "section": "FIGURE 15 LEVERS FOR AGRIFOOD SYSTEMS TRANSFORMATION",
+      "chunk_type": "text"
+    }
+  },
+  {
+    "id": "edcbb1c3c68ffea6e9364e9a7e42fbfa",
+    "text": "| IMPACT AREA                                                | LEVER                                                                                                                                                                        | POTENTIAL TRANSFORMATION PATHWAYS                                                                                                                                                                                                                                                                                                                                           |\n|------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|\n| AGRIFOOD SUPPLY CHAINS                                     | Trade and market interventions Fiscal subsidies to producers Laws and regulations Public and private capital                                                                 | Generate price incentives or disincentives to stimulate production of sustainable and nutritious foods Stimulate production of specific sustainable and nutritious foods and influence input use Restrict environmental impact, safeguard labour well-being, manage food safety, food labelling and food fortification Facilitate investment in sustainable and transparent |\n| FOOD CONSUMPTION                                           | Fiscal subsidies to consumers Taxes on foods that constitute unhealthy and unsustainable diets Consumer purchasing power Marketing and promotion Labelling and certification | Incentivize the consumption of sustainable and healthy diets Disincentivize the consumption of foods that constitute unhealthy and unsustainable diets Prioritize products with clear information, reflecting values Promote the consumption of nutritious foods Enable consumers to choose nutritious and sustainable foods                                                |\n| GENERAL SERVICES                                           | Infrastructure expenditure Knowledge transfer services Inspection services Research and development                                                                          | Target bottlenecks contributing to inefficiencies, expensive foods and food loss and waste (e.g. invest in cold storage) Disseminate knowledge on sustainable agrifood systems practices and technologies Manage food safety Advance science, innovations and technologies that improve the sustainability of agrifood systems                                              |\n| DECISION-MAKER OR STAKEHOLDER INFLUENCING CONTROL OF LEVER | DECISION-MAKER OR STAKEHOLDER INFLUENCING CONTROL OF LEVER                                                                                                                   | DECISION-MAKER OR STAKEHOLDER INFLUENCING CONTROL OF LEVER                                                                                                                                                                                                                                                                                                                  |",
+    "metadata": {
+      "source_file": "2023_pdf.pdf",
+      "year": 2023,
+      "page_number": 24,
+      "section": "FIGURE 15 LEVERS FOR AGRIFOOD SYSTEMS TRANSFORMATION",
+      "chunk_type": "table"
+    }
+  },
+  {
+    "id": "e0424c5548bd297d2234f7a222767e84",
+    "text": "SOURCE: Authors' own elaboration.\nvalue chain or on to consumers in the form of higher food prices. \u00bb\nThe alternative is to apply the beneficiary pays principle, which places the burden of covering the true costs of agrifood systems activities on the beneficiaries - usually the public, but also specific groups particularly affected by activities in which they are not involved. In such cases, policies should not result in an increase in the price of food. One example is payment for environmental services, where the beneficiary pays the parties whose activities may be damaging to the environment to modify their behaviour.\nOne set of policies involving a mixture of the polluter pays principle and the beneficiary pays principle is the repurposing of agricultural subsidies. However, subsidies place a burden on already scarce fiscal resources. Ultimately, the choice between the policy instruments will depend on equity implications, which, in turn, depend on who the beneficiaries are.\nTargeted TCA assessments can inform the design of taxation and repurposing schemes to change relative food prices in favour of more nutritious and sustainable options. When tax revenues are directed to promote healthy and sustainable diets, household food budgets might remain unchanged. In the long term, improvements in public health leading to increased productivity could translate into higher household incomes. In this case, even if healthier diets may be costlier, the increase in incomes could help offset this additional expense. However, more research is needed to understand the costs involved.",
+    "metadata": {
+      "source_file": "2023_pdf.pdf",
+      "year": 2023,
+      "page_number": 24,
+      "section": "FIGURE 15 LEVERS FOR AGRIFOOD SYSTEMS TRANSFORMATION",
+      "chunk_type": "text"
+    }
+  },
+  {
+    "id": "e4152444dedbc912fc58223750c1c921",
+    "text": "Creating an enabling environment to scale TCA for agrifood systems transformation\nScaling up the adoption of TCA cannot be achieved by a single set of actors; it requires complementary contributions from different stakeholders that influence the functioning of agrifood businesses. Governments, with their policies, laws and regulations, play the central role in creating a conducive environment for the scaling of TCA. Research organizations and standard setters are also key for advancing methodologies and setting standards for data collection. Ultimately, it is the producers, businesses and consumers and the alliances they create - that will make the change and implement new standards.\nFor this to happen on a large scale, especially in middle- and low-income countries, two major barriers must be overcome: data scarcity and lack of capacity.",
+    "metadata": {
+      "source_file": "2023_pdf.pdf",
+      "year": 2023,
+      "page_number": 25,
+      "section": "Creating an enabling environment to scale TCA for agrifood systems transformation",
+      "chunk_type": "text"
+    }
+  },
+  {
+    "id": "6092ec17bbc7bb87bbb1fc99957654ce",
+    "text": "FOR THE FIRST TIME EVER, FAO WILL DEDICATE TWO CONSECUTIVE EDITIONS OF THE STATE OF FOOD AND AGRICULTURE TO THE SAME THEME\nBy dedicating two editions to this topic, FAO is investing in the disclosure of relevant information to guide decision-making in agrifood systems towards sustainability. In this year's report, novel findings of the preliminary national assessments have been presented, creating an unprecedented opportunity to support decision-makers worldwide in pinpointing the broad (hidden) challenges faced by their systems and initiate a process to construct a joint vision for agrifood systems transformation.\nNext year's report will emphasize how targeted assessments can be tailored based on the priorities of policymakers in specific contexts. The aim will be to showcase the flexibility of TCA in its application to different scopes, from an entire agrifood system down to a single product. As a continuation of the work started in this report, scenario and policy analyses will feed into TCA, examining a range of plausible futures, including the outcomes and effectiveness of various policy or management options to guide the transformation of agrifood systems for the better. n",
+    "metadata": {
+      "source_file": "2023_pdf.pdf",
+      "year": 2023,
+      "page_number": 26,
+      "section": "FOR THE FIRST TIME EVER, FAO WILL DEDICATE TWO CONSECUTIVE EDITIONS OF THE STATE OF FOOD AND AGRICULTURE TO THE SAME THEME",
+      "chunk_type": "text"
+    }
+  },
+  {
+    "id": "edf489a17cebe713edd366ab0daae6b9",
+    "text": "2025\nI N   B R I E F",
+    "metadata": {
+      "source_file": "2025_pdf.pdf",
+      "year": 2025,
+      "page_number": 1,
+      "section": "",
+      "chunk_type": "text"
+    }
+  },
+  {
+    "id": "5c1dc9730aa848c9addb78e5508d3379",
+    "text": "FOOD AND AGRICULTURE THE STATE OF\nADDRESSING LAND DEGRADATION ACROSS LANDHOLDING SCALES\nThis booklet contains the core messages and content from The State of Food and Agriculture 2025 . The numbering of tables and figures corresponds to that publication, available at: https://doi.org/10.4060/cd7067en",
+    "metadata": {
+      "source_file": "2025_pdf.pdf",
+      "year": 2025,
+      "page_number": 1,
+      "section": "FOOD AND AGRICULTURE THE STATE OF",
+      "chunk_type": "text"
+    }
+  },
+  {
+    "id": "3f798b86fe737f0179e19e7e435a292d",
+    "text": "Required citation :\nFAO. 2025. In Brief to The State of Food and Agriculture 2025 - Addressing land degradation across landholding scales. Rome. https://doi.org/10.4060/cd7071en\nThe designations employed and the presentation of material in this information product do not imply the expression of any opinion whatsoever on the part of the Food and Agriculture Organization of the United Nations (FAO) concerning the legal or development status of any country, territory, city or area or of its authorities, or concerning the delimitation of its frontiers or boundaries. Dashed lines on maps represent approximate border lines for which there may not yet be full agreement. The mention of specific companies or products of manufacturers, whether or not these have been patented, does not imply that these have been endorsed or recommended by FAO in preference to others of a similar nature that are not mentioned.",
+    "metadata": {
+      "source_file": "2025_pdf.pdf",
+      "year": 2025,
+      "page_number": 2,
+      "section": "Required citation :",
+      "chunk_type": "text"
+    }
+  },
+  {
+    "id": "05a95a2c6cf9fa2ee533edc1f6344c22",
+    "text": "ISBN 978-92-5-140144-6\n\u00a9 FAO, 2025\nSome rights reserved. This work is made available under the Creative Commons Attribution- 4.0 International licence (CC BY 4.0: https://creativecommons.org/licenses/by/4.0/legalcode.en).\nUnder the terms of this licence, this work may be copied, redistributed and adapted, provided that the work is appropriately cited. In any use of this work, there should be no suggestion that FAO endorses any specific organization, products or services. The use of the FAO logo is not permitted. If a translation or adaptation of this work is created, it must include the following disclaimer along with the required citation: 'This translation [or adaptation] was not created by the Food and Agriculture Organization of the United Nations (FAO). FAO is not responsible for the content or accuracy of this translation [or adaptation]. The original English edition shall be the authoritative edition.'\nAny dispute arising under this licence that cannot be settled amicably shall be referred to arbitration in accordance with the Arbitration Rules of the United Nations Commission on International Trade Law (UNCITRAL). The parties shall be bound by any arbitration award rendered as a result of such arbitration as the final adjudication of such a dispute.",
+    "metadata": {
+      "source_file": "2025_pdf.pdf",
+      "year": 2025,
+      "page_number": 2,
+      "section": "ISBN 978-92-5-140144-6",
+      "chunk_type": "text"
+    }
+  },
+  {
+    "id": "a29548f50a63e5ff8039702d28b88a68",
+    "text": "Third-party materials . This Creative Commons licence CC BY 4.0 does not apply to non-FAO copyright materials included in this publication. Users wishing to reuse material from this work that is attributed to a third party, such as tables, figures or images, are responsible for determining whether permission is needed for that reuse and for obtaining permission from the copyright holder. The risk of claims resulting from infringement of any third-party-owned component in the work rests solely with the user.\nFAO photographs . FAO photographs that may appear in this work are not subject to the above-mentioned Creative Commons licence. Queries for the use of any FAO photographs should be submitted to:",
+    "metadata": {
+      "source_file": "2025_pdf.pdf",
+      "year": 2025,
+      "page_number": 2,
+      "section": "ISBN 978-92-5-140144-6",
+      "chunk_type": "text"
+    }
+  },
+  {
+    "id": "ab51b9dcb79b7857e1c13ff889a29543",
+    "text": "photo-library@fao.org.\nSales, rights and licensing . FAO information products are available on the FAO website (www.fao.org/publications) and print copies can be purchased through the distributors listed there. For general enquiries about FAO publications please contact:  publications@fao.org. Queries regarding rights and licensing of publications should be submitted to: copyright@fao.org.",
+    "metadata": {
+      "source_file": "2025_pdf.pdf",
+      "year": 2025,
+      "page_number": 2,
+      "section": "photo-library@fao.org.",
+      "chunk_type": "text"
+    }
+  },
+  {
+    "id": "94b681dbf2a1c05ca58ddc7981b0ca67",
+    "text": "COVER PHOTOGRAPH \u00a9 iStock.com/Andrey Danilovich",
+    "metadata": {
+      "source_file": "2025_pdf.pdf",
+      "year": 2025,
+      "page_number": 2,
+      "section": "COVER PHOTOGRAPH \u00a9 iStock.com/Andrey Danilovich",
+      "chunk_type": "text"
+    }
+  },
+  {
+    "id": "79c55febb94602065c771a979cf4754f",
+    "text": "CORE MESSAGES\nFOREWORD\nSUMMARY\nFIGURE 3   Spectrum of land degradation and\nrestoration pathways\nFIGURE 5   Drivers of agricultural land use and\nmanagement\nFIGURE 10   Population hotspots exposed to\ndegradation-induced yield losses and all-cause\nyield gaps\nFIGURE 9   Estimated annual and average production\nlosses due to land degradation by income group\nCORE MESSAGES\n1 Land is a finite, essential, non-substitutable resource that underpins food security, livelihoods, biodiversity, and mitigation of and adaptation to climate change. Yet, land degradation - driven by intensifying pressures - is now a pervasive and silent global challenge, eroding productivity and ecosystem health in countries of all income levels.\n2 Land degradation - driven by human activities such as deforestation, overgrazing and unsustainable farming - refers to a persistent decline in land's ability to sustain ecosystem functions and services. Its impacts range from subtle productivity losses to complete agricultural abandonment reinforcing the urgent need for sustainable land management or restoration.\n3 Around 1.7\u00a0billion people live in areas experiencing sizeable degradation-induced crop yield losses. Middle-income countries are the most affected, accounting for nearly 1\u00a0billion people. In high-income countries, intensive input use sustains yields but masks degradation and increases environmental harm.",
+    "metadata": {
+      "source_file": "2025_pdf.pdf",
+      "year": 2025,
+      "page_number": 3,
+      "section": "CORE MESSAGES",
+      "chunk_type": "text"
+    }
+  },
+  {
+    "id": "1b2030451c5c5ce11d63f54002287cce",
+    "text": "4 Farm size strongly influences land management and food production strategies, as well as farmers' ability to address land degradation. Of the world's 570\u00a0million farms, 85\u00a0percent are smaller than 2\u00a0hectares (ha) and cultivate just 9\u00a0percent of farmland, while the 0.1\u00a0percent of farms over 1\u00a0000\u00a0ha control nearly 50\u00a0percent. Medium-sized farms - those between 2\u00a0ha and 50\u00a0ha - play a particularly important role in Africa and Asia, where they manage about half of all agricultural land.\n5 The vast diversity in farm size underscores the need for scale-sensitive approaches to land degradation, food security and sustainability. Smallholder farmers working under resource constraints and on marginal lands require targeted support to sustainably intensify production.\n6 Closing yield gaps, especially in socioeconomically vulnerable hotspots in sub-Saharan Africa and Southern Asia, without further degrading land, depends on access to appropriate technologies and extension services, secure tenure, and inclusive financing, alongside enabling environments that break unsustainable patterns.\n7 Tackling land degradation at scale hinges on engaging large commercial farms, whose management decisions shape most of the world's agricultural land. Effective policies, environmental compliance and incentive schemes that reward ecosystem stewardship are essential to align productivity goals with long-term sustainability.",
+    "metadata": {
+      "source_file": "2025_pdf.pdf",
+      "year": 2025,
+      "page_number": 4,
+      "section": "CORE MESSAGES",
+      "chunk_type": "text"
+    }
+  },
+  {
+    "id": "ed1929639c90eae3ef5c81ba55af6976",
+    "text": "8 The viability of farms of all sizes is central to ensuring food security. Medium and large farms produce, respectively, 26\u00a0percent and 58\u00a0percent of the kilocalories provided by crops globally; they play a key role in global trade and supply chains. On the other hand, smallholders, while producing just 16 percent globally, are vital in low- and lower-middle-income countries, where they account for about 60\u00a0percent.\n9 Restoration strategies must be tailored to the severity and context of land degradation. Severely degraded areas may require transformative interventions, while land still in production can benefit from improved management practices.\n10 Agri-environmental policies aimed at improving land use and management are expanding globally, but their adoption remains uneven. While high-income countries have implemented a wide range of regulatory and incentive-based approaches, low-income countries face constraints in deploying such measures; this highlights disparities in policy priorities, institutional capacity and access to resources.\n11 Regulatory measures consistently improve land conditions across all land cover types; on the other hand, agri-environmental payments are particularly effective on forest lands and croplands but they require funding. A combination of both approaches generates the greatest potential to align private incentives with public benefits for reversing land degradation.",
+    "metadata": {
+      "source_file": "2025_pdf.pdf",
+      "year": 2025,
+      "page_number": 4,
+      "section": "CORE MESSAGES",
+      "chunk_type": "text"
+    }
+  },
+  {
+    "id": "ec40fe6e42dbbd6355bd0d672a5f5a5f",
+    "text": "12 Land degradation is neither inevitable nor irreversible. Strategic investments in people, institutions and land-friendly practices can transform agriculture from a driver of degradation to a source of restoration, strengthening agrifood systems and safeguarding the natural foundations of human well-being.",
+    "metadata": {
+      "source_file": "2025_pdf.pdf",
+      "year": 2025,
+      "page_number": 5,
+      "section": "CORE MESSAGES",
+      "chunk_type": "text"
+    }
+  },
+  {
+    "id": "c56e566677cb8f95bd4c7347b963f979",
+    "text": "FOREWORD\nA griculture stands as one of humanity's most transformative achievements. It has enabled the rise of civilizations, sustained growing populations, and shaped the landscapes we depend on today. It is a testament to our collective ingenuity, cooperation and capacity to adapt.\nYet, the very success of agriculture has brought new challenges. The land that has long sustained us is now under pressure. Agricultural expansion remains the leading driver of global deforestation. In some regions, cropland continues to expand at the expense of forests and rangelands, while in others, land is being abandoned due to degradation. Today, nearly 1.7\u00a0billion people live in areas where land degradation contributes to yield losses and food insecurity. These impacts are unevenly distributed: in high-income countries, degradation is often masked by intensive input use, while in low-income countries, especially in sub-Saharan Africa, yield gaps are driven by limited access to inputs, credit and markets. The convergence of degraded land, poverty and malnutrition creates vulnerability hotspots that demand urgent, targeted and comprehensive responses.\nThis year's The State of Food and Agriculture report focuses on land degradation a\u00a0growing threat to agricultural productivity, food security and ecosystem resilience. It presents new evidence on the economic costs of degradation and the potential for recovery across all scales of agricultural production. From smallholders managing marginal plots to large-scale commercial farms operating vast swathes of land, the report highlights how targeted investments and sustainable practices can contribute to land productivity and strengthen the resilience of agrifood systems. The report also provides updated global estimates on farm numbers and land distribution, offering new insights into who is producing what.",
+    "metadata": {
+      "source_file": "2025_pdf.pdf",
+      "year": 2025,
+      "page_number": 6,
+      "section": "FOREWORD",
+      "chunk_type": "text"
+    }
+  },
+  {
+    "id": "548b7c2439cb4955b24e0e358d98a1ff",
+    "text": "Of the approximately 570\u00a0million farms worldwide, 85\u00a0percent are smaller than 2\u00a0hectares, yet they operate just 9\u00a0percent of agricultural land. In contrast, farms over 1\u00a0000\u00a0hectares represent only 0.1\u00a0percent of all farms but manage half of the world's farmland. Despite persistent constraints, nearly 500\u00a0million smallholders contribute significantly to global food supply. At the same time, larger farms - particularly those exceeding 50 hectares - have a disproportionate influence on land use and food provision, positioning them as key actors in the global response to land degradation. These patterns underscore the need for differentiated strategies that reflect the diversity of land users and their roles in shaping sustainable agrifood systems.\nEncouragingly, the report offers a message of hope. Reversing land degradation on existing croplands through sustainable land use and management could close yield gaps to support the livelihoods of hundreds of millions of producers. Additionally, restoring abandoned cropland could feed hundreds of millions more people. These findings represent real opportunities to improve food security, reduce pressure on natural ecosystems, and build more resilient agrifood systems.",
+    "metadata": {
+      "source_file": "2025_pdf.pdf",
+      "year": 2025,
+      "page_number": 6,
+      "section": "FOREWORD",
+      "chunk_type": "text"
+    }
+  },
+  {
+    "id": "7431ba54107e65d4bb7cd45943353a33",
+    "text": "To seize these opportunities, we must act decisively. Sustainable land management requires enabling environments that support long-term investment, innovation and stewardship. Secure land tenure - for both individuals and communities - is essential. When land users have confidence in their rights, they are more likely to invest in soil conservation, crop diversity and productivity. Yet, gender disparities persist. In many countries, women remain less likely to hold secure land rights, despite evidence that empowering women leads to better outcomes for households and ecosystems.\nPolicy instruments must be tailored to context. Regulatory approaches such as land-use zoning and conservation mandates are essential, but their effectiveness can be enhanced by incentive-based mechanisms and cross-compliance schemes. Agri-environmental payments and conditional support can align private incentives with public benefits - but only if they are economically viable and well targeted.\nAt FAO, we are committed to supporting Members in achieving Land Degradation Neutrality targets and the Sustainable Development Goals. Through innovation, partnerships and targeted investment, we can transform agriculture into a force for regeneration - delivering on the Four Betters: better production, better nutrition, a better environment and a better life - leaving no one behind.",
+    "metadata": {
+      "source_file": "2025_pdf.pdf",
+      "year": 2025,
+      "page_number": 7,
+      "section": "FOREWORD",
+      "chunk_type": "text"
+    }
+  },
+  {
+    "id": "045fad0a0b17c3cfdc529fcc9fcf4cbd",
+    "text": "In 2025, FAO is reaffirming its commitment to sustainable land management. This edition of The State of Food and Agriculture is part of this commitment to provide a comprehensive evidence base to guide policy, investment and action at all levels.\nThe land has sustained us for millennia. Now, it is our turn to care for it - wisely, justly and together for a better food-secure future for generations to come.\nQu Dongyu FAO Director-General\nSUMMARY\nL and is the foundation of our global agrifood systems, supporting over 95\u00a0percent of food production while providing essential ecosystem services that sustain life on Earth. As a finite resource, it faces unprecedented pressures from competing demands including urban expansion, biofuel production, and changing consumption patterns driven by rising incomes and shifting diets. This critical resource underpins not only food security but also biodiversity conservation, climate regulation and the livelihoods of 892\u00a0million agricultural workers globally.\nThe expansion of agriculture has fundamentally transformed land-use patterns across the planet over the centuries. In the twenty-first century, between 2001 and 2023, global agricultural area decreased by 78\u00a0million hectares (Mha) (-2\u00a0percent), with cropland area increasing by 78\u00a0Mha and permanent meadows and pastures decreasing by 151\u00a0Mha.",
+    "metadata": {
+      "source_file": "2025_pdf.pdf",
+      "year": 2025,
+      "page_number": 7,
+      "section": "FOREWORD",
+      "chunk_type": "text"
+    }
+  },
+  {
+    "id": "fb47e5aa0a8cb6399e426febf9c19fd1",
+    "text": "These changes exhibit significant regional variations. Sub-Saharan Africa witnessed cropland expansion of 69\u00a0Mha accompanied by 72\u00a0Mha of forest loss, while Latin America saw 25\u00a0Mha of cropland growth alongside 85\u00a0Mha of net forest area loss. Agricultural expansion remains the primary driver of global deforestation, accounting for nearly 90\u00a0percent of forest loss. In this century, another important aspect to consider is that approximately 3.6\u00a0Mha of croplands are abandoned annually, with land degradation likely playing a significant role in these losses.\nHuman-induced land degradation represents a growing threat to agricultural productivity and food security. This long-term decline in land's capacity to provide essential ecosystem functions results from complex interactions between environmental pressures and human activities including deforestation, overgrazing, and unsustainable farming practices leading to nutrient depletion and salinization. Today, this degradation manifests across all agricultural landscapes, creating a spectrum of impacts from subtle productivity declines to complete agricultural abandonment.\nThis troubling pattern unfolds within a wider context of systemic strain on agricultural production systems. Despite remarkable productivity gains that have quadrupled global agricultural output since 1961 with limited land expansion, worrying trends have emerged. Total factor productivity growth, which reflects technological advancement and efficiency improvements, has declined since the 2000s, particularly in the Global South where some countries show negative growth rates. This decline, coupled with persistent yield gaps between potential and actual production, threatens future food security and may drive further agricultural expansion into fragile ecosystems.",
+    "metadata": {
+      "source_file": "2025_pdf.pdf",
+      "year": 2025,
+      "page_number": 9,
+      "section": "FOREWORD",
+      "chunk_type": "text"
+    }
+  },
+  {
+    "id": "a8303632f2eed97de32c6bfda9fa0810",
+    "text": "The international community has recognized land degradation as a critical challenge, with over 130\u00a0countries committing to Land Degradation Neutrality under the United Nations Convention to Combat Desertification (UNCCD). Achieving this goal requires balancing degradation with restoration to maintain the total stock of healthy land. However, although restoration investments offer returns far exceeding costs, most benefits accrue to wider society well into the future, while costs fall on individual landholders today. This creates a misalignment between private incentives and public goods that necessitates supportive policies and public investment.\nB\nR\nI\nE\nF\nLand-use decisions emerge from a complex web of drivers operating at global, national and local levels. Global markets and trade allow countries to draw on resources from exporting nations while transmitting consumption impacts across borders. At national level, policies, infrastructure and institutions shape the context within which farmers operate, while local decisions reflect farmers' available resources including land size, capital, tenure, and access to inputs and information.\nThe heterogeneity in land management affects degradation of croplands in major ways. This matters for food security because croplands produce the vast majority of global calories and proteins. However, understanding the true impact of land degradation on food production requires sophisticated analysis. This report presents new evidence establishing a causal relationship between historical land degradation and current yield losses on croplands, isolating the specific impacts of degradation from other factors affecting agricultural productivity.",
+    "metadata": {
+      "source_file": "2025_pdf.pdf",
+      "year": 2025,
+      "page_number": 10,
+      "section": "FOREWORD",
+      "chunk_type": "text"
+    }
+  },
+  {
+    "id": "c139fb4779cf608d7349a802dcf30036",
+    "text": "The human toll of land degradation on croplands is sobering: approximately 1.7\u00a0billion people worldwide live in areas experiencing yield gaps linked to human-induced land degradation.\nThe largest affected populations reside in Eastern and Southern Asia regions that have accumulated a substantial degradation debt and also have high population densities. Remarkably, reversing just 10\u00a0percent of human-induced degradation on current croplands could restore production sufficient to feed an additional 154\u00a0million people annually. However, these figures represent only a fraction of the true cost. First, these estimates overlook the role of degradation in land abandonment. Research suggests that restoring abandoned croplands to productive use could potentially feed between 292\u00a0and 476\u00a0million people. Second, the estimates exclude impacts on pasturelands and the broader ecosystem services that benefit society at large, making land degradation a challenge requiring collective action for the provision of these public goods.",
+    "metadata": {
+      "source_file": "2025_pdf.pdf",
+      "year": 2025,
+      "page_number": 12,
+      "section": "The human toll of land degradation on croplands is sobering: approximately 1.7\u00a0billion people worldwide live in areas experiencing yield gaps linked to human-induced land degradation.",
+      "chunk_type": "text"
+    }
+  },
+  {
+    "id": "bb9471b92b91eff2e2f0cea003c96376",
+    "text": "The relationship between land degradation and agricultural productivity varies dramatically across regions and income levels. In\nhigh-income countries with intensive agricultural systems, the per hectare production losses from degradation are particularly severe, though often masked by heavy application of synthetic fertilizers and other inputs. This compensatory strategy creates a troubling paradox: while maintaining high yields in the short term, it generates diminishing returns, increases production costs, and often exacerbates the underlying degradation through soil acidification, nutrient imbalances and pollution. Furthermore, threshold effects associated with land degradation may lead to land abandonment in areas with a long history of intensive agricultural systems.\nIn stark contrast, most of sub-Saharan Africa exhibits relatively low degradation-induced yield losses, not because soils are healthier, but because other constraints - including limited access to inputs, mechanization, credit and markets - dominate as causes of yield gaps. This finding carries crucial policy implications: while avoiding land degradation remains important, addressing these constraints would have more immediate impact on closing yield gaps in these regions. However, this must be done carefully to avoid repeating the unsustainable intensification pathways that have led to costly degradation in today's high-input agricultural systems.",
+    "metadata": {
+      "source_file": "2025_pdf.pdf",
+      "year": 2025,
+      "page_number": 12,
+      "section": "The relationship between land degradation and agricultural productivity varies dramatically across regions and income levels. In",
+      "chunk_type": "text"
+    }
+  },
+  {
+    "id": "8d0b5408ea775f033cb71a4c0c11b46c",
+    "text": "FIGURE 9 ESTIMATED ANNUAL AND AVERAGE PRODUCTION LOSSES DUE TO LAND DEGRADATION BY INCOME GROUP\nNOTES: Panel\u00a0A shows the total annual production loss for each income group associated with a simulated 1\u00a0percent increase in land degradation. Panel\u00a0B shows the average national per hectare production loss for countries within each income group associated with a simulated 1\u00a0percent increase in land degradation. Country income groups are classified as low-income countries (LICs), lower-middle-income countries (LMICs), upper-middle-income countries (UMICs) and high-income countries (HICs), according to World Bank definitions for the reference year of the data. Losses are calculated based on estimated yield declines under degradation, applied to national crop production for the year 2020. Crop-level harvest area is from FAO & IIASA. 2025. Global Agro-ecological Zoning version 5 (GAEZ v5) Model documentation . [Accessed on 27 June 2025]. https://data.apps.fao.org/gaez/?lang=en. Licence: CC-BY-4.0.\nSOURCE: Author's own elaboration based on Hadi, H. & Wuepper, D. 2025. A global yield gap assessment to link land degradation to socioeconomic risks -Background paper for The State of Food and Agriculture 2025 . FAO Agricultural Development Economics Working Paper 25-16. Rome, FAO.",
+    "metadata": {
+      "source_file": "2025_pdf.pdf",
+      "year": 2025,
+      "page_number": 14,
+      "section": "FIGURE 9 ESTIMATED ANNUAL AND AVERAGE PRODUCTION LOSSES DUE TO LAND DEGRADATION BY INCOME GROUP",
+      "chunk_type": "text"
+    }
+  },
+  {
+    "id": "b5dbe294a72df488e3fef2e7297a29b8",
+    "text": "https://doi.org/10.4060/cd7067en-fig09\nenvironmental degradation and human deprivation that demands urgent and targeted responses.\nThe path forward requires navigation of complex trade-offs between agricultural intensification and environmental sustainability. Historical debates between land sparing (intensive agriculture on smaller areas) and land sharing (wildlife-friendly farming over larger areas) have evolved towards recognition that both approaches have\nThe convergence of land degradation, poverty and food insecurity creates particularly concerning vulnerability hotspots. Analysis reveals that the most severe overlaps occur in Southern Asia and sub-Saharan Africa, where degraded lands coincide with high poverty rates and childhood stunting. Overall, 47\u00a0million children under five years of age suffering from stunting live in hotspots where stunting overlaps with significant yield losses from land degradation. These hotspots represent a convergence of",
+    "metadata": {
+      "source_file": "2025_pdf.pdf",
+      "year": 2025,
+      "page_number": 14,
+      "section": "FIGURE 9 ESTIMATED ANNUAL AND AVERAGE PRODUCTION LOSSES DUE TO LAND DEGRADATION BY INCOME GROUP",
+      "chunk_type": "text"
+    }
+  },
+  {
+    "id": "0afa9feae1390948ff82f4f9bd8051a6",
+    "text": "FIGURE 11 POVERTY, DEGRADATION-INDUCED YIELD LOSSES AND ALL-CAUSE YIELD GAPS FOR SUB-SAHARAN AFRICA AND SOUTHERN ASIA\nmerit depending on context. Recent research demonstrates that improved crop technologies actually reduced global cropland by 16\u00a0Mha between 1961 and 2015 - challenging narratives about the negative environmental impacts of intensification. The most promising solutions combine strategies that enhance productivity while maintaining ecological integrity, requiring careful policy design that aligns economic incentives with environmental goals.\nBeyond croplands, degradation affects all agricultural systems, undermining livestock production in rangelands and through forest loss driven by agricultural expansion - disrupting climate patterns and biodiversity. The interconnectedness of these systems means degradation in one area cascades into other areas, creating feedback loops that amplify impacts. Nearly 90\u00a0percent of global deforestation stems from agriculture, with cropland expansion and pasture creation the primary drivers, highlighting the urgent https://doi.org/10.4060/cd7067en-fig13\nability to invest in reducing, reversing and restoring degradation on croplands - while improving productivity can differ significantly depending on farm size, land conditions and socioeconomic factors.",
+    "metadata": {
+      "source_file": "2025_pdf.pdf",
+      "year": 2025,
+      "page_number": 15,
+      "section": "FIGURE 11 POVERTY, DEGRADATION-INDUCED YIELD LOSSES AND ALL-CAUSE YIELD GAPS FOR SUB-SAHARAN AFRICA AND SOUTHERN ASIA",
+      "chunk_type": "text"
+    }
+  },
+  {
+    "id": "695b64eabe43a65331712415158f3ca5",
+    "text": "Farm size, while not the only factor influencing land management and food production, shapes all other determinants in important ways.\nLarger farms often have more resources to invest in advanced technologies that\nneed for integrated landscape management approaches.\nThe findings underscore that land degradation is not an inevitable consequence of agriculture but rather the result of specific management choices and policy failures. Addressing this requires recognizing the challenges farms face in tackling land degradation and food security, and the underlying drivers. Both the incentive and the https://doi.org/10.4060/cd7067en-fig15\nUnderstanding these dynamics is essential for designing effective policies that enable all farmers to contribute to both food security and environmental sustainability, ensuring that the land that feeds us today remains productive for generations to come.\nOf the world's roughly 570\u00a0million farms, 85\u00a0percent are smaller than\noptimize input use and productivity - but which can exacerbate land degradation. However, these farms may also have greater incentives to maintain land quality, if it is clearly linked to long-term profitability. Conversely, smaller farms often contend with more vulnerable land conditions, and struggle with limited resources and multiple market constraints.",
+    "metadata": {
+      "source_file": "2025_pdf.pdf",
+      "year": 2025,
+      "page_number": 16,
+      "section": "FIGURE 11 POVERTY, DEGRADATION-INDUCED YIELD LOSSES AND ALL-CAUSE YIELD GAPS FOR SUB-SAHARAN AFRICA AND SOUTHERN ASIA",
+      "chunk_type": "text"
+    }
+  },
+  {
+    "id": "deb2f7fdcfd526062ee6f83415740e0a",
+    "text": "https://doi.org/10.4060/cd7067en-fig18\nin Europe, the Americas and Oceania, farms exceeding 1\u00a0000\u00a0ha control the greater part of farmland.\nDespite facing persistent constraints including limited access to land, credit, inputs, technology and markets, the world's 500 million smallholders make remarkable contributions to global food supply. The crops produced by these farmers contribute approximately 16\u00a0percent of global dietary energy, 12\u00a0percent of proteins, and 9\u00a0percent of fats derived from crops. Their contribution is\n2\u00a0ha yet cultivate only 9\u00a0percent of farmland, while the 0.1\u00a0percent exceeding 1\u00a0000\u00a0ha command about half of all agricultural land - a disparity that shapes strategies for land degradation control, food security and long-term resource governance. Regional patterns deepen the contrast: Latin America and the Caribbean host just 3\u00a0percent of farms because holdings are generally large; in Asia and Africa, smallholders dominate numerically, but farms of 2\u00a0to 50\u00a0ha work around half the farmland; and particularly significant for certain crop types: farms smaller than 5\u00a0ha produce almost 50\u00a0percent of global stimulants, spices and aromatic crops, while contributing between 20\u00a0and 30\u00a0percent of cereals, fruits and vegetables. This production profile reflects not only their importance to local agrifood systems and dietary diversity but also their role in high-value crops that can enhance rural livelihoods.",
+    "metadata": {
+      "source_file": "2025_pdf.pdf",
+      "year": 2025,
+      "page_number": 17,
+      "section": "FIGURE 11 POVERTY, DEGRADATION-INDUCED YIELD LOSSES AND ALL-CAUSE YIELD GAPS FOR SUB-SAHARAN AFRICA AND SOUTHERN ASIA",
+      "chunk_type": "text"
+    }
+  },
+  {
+    "id": "205c0127a8883b6c10efcbbaa5899fb9",
+    "text": "The dominance of large-scale operations in globally traded commodities underscores their outsized influence on food availability and their critical responsibility for sustainable land management. Large farms, particularly those exceeding 50\u00a0ha, dominate global production of cereals, pulses, sugars and oil crops - commodities that form the backbone of international trade and urban food systems. These operations produce more than 55\u00a0percent of global crop-derived nutrients, with the largest category (>1\u00a0000\u00a0ha) accounting for nearly one-sixth of global food energy from crops. This concentration is most extreme in Northern America, where these mega-farms produce almost half of the region's crop-derived dietary energy, driven primarily by industrial agriculture in the United States of America.\nFarm size patterns are evolving differently across regions, defying simple narratives of consolidation. While average farm sizes have increased in Latin America, Europe and Central Asia over the past two decades, they have decreased in most of Asia and continue to shrink in sub-Saharan Africa. High-income countries show increasing polarization, with both mean and median farm sizes growing but the gap between them widening, indicating greater inequality. In Africa, the persistence of very small farms combined with poor soil fertility creates a double poverty trap: farmers can neither produce enough for household needs nor invest in restoring soil productivity, perpetuating cycles of degradation and food insecurity.",
+    "metadata": {
+      "source_file": "2025_pdf.pdf",
+      "year": 2025,
+      "page_number": 18,
+      "section": "FIGURE 11 POVERTY, DEGRADATION-INDUCED YIELD LOSSES AND ALL-CAUSE YIELD GAPS FOR SUB-SAHARAN AFRICA AND SOUTHERN ASIA",
+      "chunk_type": "text"
+    }
+  },
+  {
+    "id": "6da4e137018e6f83e274f494bcba14ae",
+    "text": "The intersection of farm size with land degradation reveals complex patterns requiring nuanced policy responses. All farm sizes face similar levels of accumulated soil organic carbon debt, yet the impacts and response capacities vary dramatically. Large farms in intensively cultivated regions of Europe and Northern America show the strongest causal relationship between historical degradation and current yield losses; the extent of land degradation is masked by heavy input use that maintains productivity at increasing economic and environmental cost. Conversely, smallholder-dominated regions in sub-Saharan Africa exhibit large yield gaps driven more by resource constraints than by degradation per se; still, degraded soils may respond poorly to inputs when they do become available.\nClimate change adds another layer of complexity to these challenges, with differential impacts across farm scales.\nUnder projected warming scenarios, smallholder farms in tropical regions will face disproportionate exposure to heat stress, dry spells and extreme precipitation events. Medium-sized farms may experience the highest exposure to combined stressors, while large farms in temperate regions might benefit from reduced frost days.",
+    "metadata": {
+      "source_file": "2025_pdf.pdf",
+      "year": 2025,
+      "page_number": 19,
+      "section": "FIGURE 11 POVERTY, DEGRADATION-INDUCED YIELD LOSSES AND ALL-CAUSE YIELD GAPS FOR SUB-SAHARAN AFRICA AND SOUTHERN ASIA",
+      "chunk_type": "text"
+    }
+  },
+  {
+    "id": "d6e6d486c844e3bee969e12f784fc4d1",
+    "text": "Moving forward, policies must navigate the tension between supporting smallholder livelihoods and addressing the global environmental impacts of large-scale agriculture. With large farms controlling most agricultural land, they bear primary responsibility for implementing sustainable land management at scale. Yet the sheer number of smallholders and their vulnerability to both degradation and climate change demand targeted interventions that enhance productivity without repeating the unsustainable intensification pathways observed in high-income countries.\nSuccess requires recognizing farms of all sizes as complementary components of agrifood systems, each facing distinct challenges and opportunities in the quest for land degradation neutrality and food security. Only through differentiated approaches that account for scale-specific constraints and potentials can agriculture meet growing food demands while preserving the land resources upon which future generations depend.\nAddressing land degradation requires recognizing that it is not an inevitable consequence of agriculture. With thoughtful stewardship and regenerative approaches, farming can become a force for avoiding, reducing and reversing degradation while maintaining productivity. Tenure security emerges as a fundamental enabler of sustainable land management.",
+    "metadata": {
+      "source_file": "2025_pdf.pdf",
+      "year": 2025,
+      "page_number": 20,
+      "section": "FIGURE 11 POVERTY, DEGRADATION-INDUCED YIELD LOSSES AND ALL-CAUSE YIELD GAPS FOR SUB-SAHARAN AFRICA AND SOUTHERN ASIA",
+      "chunk_type": "text"
+    }
+  },
+  {
+    "id": "d01abcc3dfd5d39ea329f7ea8e12b3be",
+    "text": "Secure land rights reduce uncertainty and encourage long-term investments in soil conservation and productivity improvements. However, significant gender inequalities persist, with women in 43\u00a0out of 49\u00a0countries with available data less likely than men to own or have secure rights to agricultural land. When women do have secure land rights, evidence shows increased investment in soil conservation, greater crop diversity and improved household food security, highlighting the critical importance of addressing these disparities.\nEnabling environments are the foundation of sustainable land management, not guarantees. Secure and enforceable land tenure, along with transparent and well-functioning land markets, empower land users to make long-term investments in land quality, adopt sustainable practices, and access credit, insurance, and extension services. However, enabling environments alone are not sufficient. Land degradation persists even in contexts with strong enabling environments, underscoring that the alignment of private incentives with public benefits is not automatic.\nA range of policy instruments exist, each with distinct strengths, limitations and implementation requirements. Policies are categorized into three broad types - regulatory, incentive-based and cross-compliance (or conditionality).",
+    "metadata": {
+      "source_file": "2025_pdf.pdf",
+      "year": 2025,
+      "page_number": 20,
+      "section": "FIGURE 11 POVERTY, DEGRADATION-INDUCED YIELD LOSSES AND ALL-CAUSE YIELD GAPS FOR SUB-SAHARAN AFRICA AND SOUTHERN ASIA",
+      "chunk_type": "text"
+    }
+  },
+  {
+    "id": "720177efd15adbf3dbc7c9db67801445",
+    "text": "\u0084 Regulatory policies are often the most direct means of addressing land degradation. These include land-use zoning, deforestation bans, and soil conservation mandates. While effective in setting clear behavioural expectations, regulations can be costly to enforce, particularly in areas with many smallholders. Moreover, if poorly designed, they may create perverse incentives, such as regulatory avoidance by fragmenting landholdings.\n\u0084 Incentive-based policies - such as payments for ecosystem services - offer financial or market-based rewards for sustainable practices. Such schemes are typically voluntary and flexible, making them attractive to land users. However, they often entail high transaction and monitoring costs, and their effectiveness depends on the level of compensation and the ease of participation. Larger farms may find it easier to engage with incentive-based schemes due to economies of scale, while smallholders may require additional support to overcome administrative and financial barriers.\n\u0084 Cross-compliance policies link government payments to adherence to environmental standards.\nWidely adopted in high-income countries, conditionality ensures that public funding supports responsible land stewardship. Its success depends on the balance between compliance costs and the value of financial incentives provided, as well as the robustness of monitoring and enforcement mechanisms.",
+    "metadata": {
+      "source_file": "2025_pdf.pdf",
+      "year": 2025,
+      "page_number": 21,
+      "section": "FIGURE 11 POVERTY, DEGRADATION-INDUCED YIELD LOSSES AND ALL-CAUSE YIELD GAPS FOR SUB-SAHARAN AFRICA AND SOUTHERN ASIA",
+      "chunk_type": "text"
+    }
+  },
+  {
+    "id": "00dbcdfe4dc74ff5c84ddcf934e21e8e",
+    "text": "Since the twentieth century, countries have implemented an expanding portfolio of policy approaches related to agriculture, land use and the environment. A notable surge in public policy adoption occurred after 2000. Regulatory instruments have formed the backbone of these efforts, typically preceding the introduction of incentive-based approaches and cross-compliance policies. Over time, the policy landscape has evolved from a predominantly regulatory focus to a more diversified mix that increasingly incorporates both incentive-based mechanisms and cross-compliance schemes.\nThe ongoing United Nations Decade on Ecosystem Restoration has increased awareness of the public good nature of actions to address land degradation and provided impetus to governments around the world to pledge sizeable investments to accelerate progress towards land degradation neutrality. The growing commitments have contributed to the diversification of policy instruments supporting sustainable land use and management. Despite the increasing adoption of agri-environmental",
+    "metadata": {
+      "source_file": "2025_pdf.pdf",
+      "year": 2025,
+      "page_number": 21,
+      "section": "FIGURE 11 POVERTY, DEGRADATION-INDUCED YIELD LOSSES AND ALL-CAUSE YIELD GAPS FOR SUB-SAHARAN AFRICA AND SOUTHERN ASIA",
+      "chunk_type": "text"
+    }
+  },
+  {
+    "id": "d43b32dec0fb61c3e52185d73bf1e839",
+    "text": "TABLE 3  LAND MANAGEMENT VS LAND-USE CHANGE INTERVENTIONS BY TYPE OF POLICY INSTRUMENT",
+    "metadata": {
+      "source_file": "2025_pdf.pdf",
+      "year": 2025,
+      "page_number": 22,
+      "section": "TABLE 3  LAND MANAGEMENT VS LAND-USE CHANGE INTERVENTIONS BY TYPE OF POLICY INSTRUMENT",
+      "chunk_type": "text"
+    }
+  },
+  {
+    "id": "2be975c76fa75a967416f45642c341e2",
+    "text": "| LAND MANAGEMENT                   | LAND MANAGEMENT                                                                                                                                                                                                                                                                                       | LAND-USE CHANGE                                                                                                                                                                                                                                |\n|-----------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|\n| REGULATORY                        | REGULATORY                                                                                                                                                                                                                                                                                            | REGULATORY                                                                                                                                                                                                                                     |\n| Does farm size matter?            | Regulation may apply across the board or only to farms above or below a certain threshold. Applying a threshold may affect incentives, leading to regulatory avoidance.                                                                                                                               | Regulation (e.g. land-use zoning or deforestation bans) tends to be applied across the board, because exemption of one farm size category leads to leakage. On small farms, land-use regulations may impose a proportionately higher burden.   |\n| Management burden                 | Burden falls on landholders to provide proof of compliance with regulations.                                                                                                                                                                                                                          | Burden is low because parties can rely on high- resolution earth observation and remote sensing data to resolve any dispute.                                                                                                                   |\n| Monitoring requirements           | Field-level checks can be resource intensive. Monitoring performance using outcome indicators is more challenging than monitoring the application of regulated practices.                                                                                                                             | Cost of monitoring is low with high-resolution earth observation data.                                                                                                                                                                         |\n| Financing needs                   | Public financing requirements are low and mainly for enforcement. Cost of applying regulated practices is borne by landholders.                                                                                                                                                                       | Public financing requirements are low and mainly for enforcement. Cost of forgone land-use options is borne by landholders.                                                                                                                    |\n| INCENTIVE-BASED                   | INCENTIVE-BASED                                                                                                                                                                                                                                                                                       | INCENTIVE-BASED                                                                                                                                                                                                                                |\n| Does farm size matter?            | Smaller farms often have limited capacity to develop proposals and do the paperwork associated with contractual arrangements.                                                                                                                                                                         | Large farms are likely to more easily incorporate land- use change for restoration purposes on part of the farm. On smaller farms, land-use change might affect overall economic viability depending on the level of incentive.                |\n| Management burden                 | Transaction costs are typically high, associated with agreeing on contracts for specific land management practices. Targeting participants based on the effectiveness of proposed actions and available budget requires effort on the part of the government.                                         | As for land management practices - with the difference that, when the incentive is set-aside land, the contractual arrangement is simpler, because there are fewer land management practice options to consider.                               |\n| Monitoring requirements           | Field-level checks can be resource intensive and ensuring additionality is not always possible. Monitoring performance using outcome indicators is more challenging than monitoring the application of incentivized practices.                                                                        | Cost of monitoring is low with high-resolution earth observation data.                                                                                                                                                                         |\n| Financing needs                   | Incentivizing uptake is costly in terms of public financing. It depends on the degree of financial incentives provided and the private benefits of land management practices received by the landholder. If these are sizeable, cost sharing between public financing and the landholder is feasible. | Compensating land rental value is costly in terms of public financing because it typically involves public funds. Costs are very high in the case of long-term land restoration projects - often cofinanced with donors or the private sector. |\n| CROSS-COMPLIANCE (CONDITIONALITY) | CROSS-COMPLIANCE (CONDITIONALITY)                                                                                                                                                                                                                                                                     | CROSS-COMPLIANCE (CONDITIONALITY)                                                                                                                                                                                                              |\n| Does farm size matter?            | Farm size matters as a function of the overlap of 1) who the regulation applies to, and 2) how payments to landholders are distributed.                                                                                                                                                               | On small farms, land-use regulations may impose a proportionately higher burden; therefore, they would need to receive substantial payments for cross- compliance to be effective.                                                             |\n| Management burden                 | Release of payments is contingent on compliance with regulations; therefore, in principle, the additional burden for landholders is zero because this burden is already considered. Conditionality on compliance may result in an administrative burden, requiring systems integration.               | As for land management practices.                                                                                                                                                                                                              |\n| Monitoring requirements           | Monitoring of regulation- and incentive-based systems already in place might need to be aligned to make cross- compliance effective. Additional monitoring requirements are likely to be marginal.                                                                                                    | As for land management practices.                                                                                                                                                                                                              |\n| Financing needs                   | Needs are minimal as interventions leverage existing programmes.                                                                                                                                                                                                                                      | As for land management practices.                                                                                                                                                                                                              |",
+    "metadata": {
+      "source_file": "2025_pdf.pdf",
+      "year": 2025,
+      "page_number": 22,
+      "section": "TABLE 3  LAND MANAGEMENT VS LAND-USE CHANGE INTERVENTIONS BY TYPE OF POLICY INSTRUMENT",
+      "chunk_type": "table"
+    }
+  },
+  {
+    "id": "fc68def11e7f03c488e154cc93272af1",
+    "text": "policies globally, their distribution remains highly uneven across regions. A significant concentration is observed in high-income countries. In contrast, low-income countries have implemented fewer agri-environmental measures, highlighting a disparity in priorities and resources that could be allocated to incentive-based schemes.\nGiven resource constraints, matching interventions to land condition and farm structure is key. Land degradation is not uniform. Even within a single farm, land parcels may vary in condition, requiring differentiated responses.\nThe 'avoid > reduce > reverse' hierarchy promoted by the UNCCD as a strategic framework for intervention is a useful way of approaching the challenges of land degradation. The main premise is to pre-emptively avoid degradation on healthy, productive lands, reduce degradation, halting its progression through improved land management practices, and finally, reverse degradation on severely degraded land, which often requires transformative measures such as change in land use, ecological restoration, and long-term investment.\nThe choice of intervention must reflect both the severity of degradation and the potential for recovery. For example, lands operating near their biophysical yield potential may respond well to incremental improvements, while severely degraded or abandoned lands may require complete shifts in land use.",
+    "metadata": {
+      "source_file": "2025_pdf.pdf",
+      "year": 2025,
+      "page_number": 22,
+      "section": "TABLE 3  LAND MANAGEMENT VS LAND-USE CHANGE INTERVENTIONS BY TYPE OF POLICY INSTRUMENT",
+      "chunk_type": "text"
+    }
+  },
+  {
+    "id": "43af9ee3f16ff88a34d4351456315b0c",
+    "text": "In terms of impacts on land degradation, land-use regulations consistently emerge as effective instruments for improving land conditions. Agri-environmental payments also show positive impacts, though with greater variability. They are particularly effective in forest conservation and contribute to improved cropland conditions globally. Overall, approaches that combine regulatory and incentive-based instruments offer strong potential to improve land conditions. Their effectiveness depends on careful tailoring to land cover types and local contexts. In croplands, for example, regulations can be complemented by payments supporting biodiversity in non-productive landscape features such as hedgerows. Ultimately, a context-specific approach that strategically combines policy instruments while considering economic and institutional capabilities is crucial for achieving meaningful improvements in land conditions worldwide.\nThe way forward. The evidence presented in this report underscores the urgency of reversing land degradation to safeguard food security, sustain livelihoods and preserve the ecological functions that underpin agrifood systems. Yet, the path forward must be as diverse and dynamic as the landscapes and land users it seeks to support.",
+    "metadata": {
+      "source_file": "2025_pdf.pdf",
+      "year": 2025,
+      "page_number": 24,
+      "section": "TABLE 3  LAND MANAGEMENT VS LAND-USE CHANGE INTERVENTIONS BY TYPE OF POLICY INSTRUMENT",
+      "chunk_type": "text"
+    }
+  },
+  {
+    "id": "b5a5045a5e6e3234b032f3e38ff01046",
+    "text": "Align global and local action. Land\ndegradation must be understood within the broader context of land-use decisions - shaped by local choices and global drivers such as trade, climate change and demographic transitions. Farmers, as private actors, make decisions primarily based on productivity and profitability. This means that efforts to promote sustainable land management must consider the economic realities they face - including the time, labour and financial costs of implementation and ensure that these do not outweigh the expected benefits. Land degradation intersects with climate change and biodiversity loss, making it central to the Rio Conventions (UNCCD, United Nations Framework Convention on Climate Change, Convention on Biological Diversity). Translating global commitments into local action requires institutional coherence, political will, and long-term financing.\nRecognize the diversity of land users. The diversity of farm sizes and structures must be embraced as a central axis of policy design. Smallholder farmers, who often operate under resource constraints and on marginal lands, need targeted support to sustainably intensify production. Closing yield gaps without further degrading land calls for access to appropriate technologies and extension services, secure land tenure, and inclusive financing mechanisms. In places where accumulated land degradation is not the primary constraint, strengthening enabling environments will be key to breaking path dependencies that have led to unsustainable intensification. At the other end of the spectrum, large-scale commercial farms though fewer in number - manage most of the world's agricultural land and have a disproportionate impact on land systems. These farms must play a leading role in achieving land degradation neutrality by complying with environmental regulations, adopting sustainable land management practices, and participating in incentive schemes that reward ecosystem stewardship.",
+    "metadata": {
+      "source_file": "2025_pdf.pdf",
+      "year": 2025,
+      "page_number": 24,
+      "section": "Align global and local action. Land",
+      "chunk_type": "text"
+    }
+  },
+  {
+    "id": "1e2f0a21659c8a088fdf6353b9201ae6",
+    "text": "Differentiate restoration strategies.\nSeverely degraded areas may require transformative interventions, including land-use change or long-term fallowing, while land in agricultural production can benefit from improved management practices that enhance productivity and resilience. This calls for a nuanced policy mix that combines regulatory frameworks with incentive-based mechanisms, underpinned by robust monitoring systems and adaptive governance. Tailoring interventions to the specific needs, capacities and responsibilities of different land users is essential for equitable and effective progress.",
+    "metadata": {
+      "source_file": "2025_pdf.pdf",
+      "year": 2025,
+      "page_number": 25,
+      "section": "Differentiate restoration strategies.",
+      "chunk_type": "text"
+    }
+  },
+  {
+    "id": "5b5547536332724a48745eae1b56c4fc",
+    "text": "Strengthening land governance is critical.\nWell-defined tenure rights - both individual and collective - are non-negotiable for sustainable land management and livelihoods. Inclusive governance structures are also essential to manage trade-offs, which are often unavoidable in land systems. Win-win scenarios are rare; thus, enabling environments must support transparent decision-making and equitable outcomes.\nScale what works. Encouragingly, sustainable land management and land restoration efforts are already underway in many parts of the world, demonstrating that solutions exist and can be scaled. These efforts show that reversing degradation is possible when the right enabling conditions are in place. However, land degradation must still be addressed within the broader context of global sustainability goals. While land is foundational to national food security and development strategies, it is also central to the global challenges of climate change and biodiversity loss. Governments and international bodies are increasingly aligning efforts; however, progress is hindered by weak implementation, limited coordination and insecure land tenure. Strengthening institutional coherence and political will is essential to translate global commitments into local action.",
+    "metadata": {
+      "source_file": "2025_pdf.pdf",
+      "year": 2025,
+      "page_number": 25,
+      "section": "Strengthening land governance is critical.",
+      "chunk_type": "text"
+    }
+  }
+]
